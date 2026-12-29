@@ -36,7 +36,7 @@
       { "m": "ken-racing/race-car-red", "at": [0.506, 2.42], "y": 0.044, "rot": 180 },
       { "m": "quat-cars/suv", "at": [0.495, 4.29], "y": 0.044, "rot": 180 },
       { "m": "ken-proto/vehicle", "at": [-0.528, 2.09], "y": 0.044 },
-      { "m": "kay-city/car-stationwagon", "at": [-0.495, 4.07], "y": 0.044, "rot": 180 }
+      { "m": "kay-city/car-station-wagon", "at": [-0.495, 4.07], "y": 0.044, "rot": 180 }
     ]
   }
 }
