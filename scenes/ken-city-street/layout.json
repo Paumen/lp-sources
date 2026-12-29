@@ -10,13 +10,13 @@
       { "m": "ken-roads/road-straight", "at": [0, 4.4], "rot": 90 }
     ],
     "buildings": [
-      { "m": "ken-commercial/building-a", "at": [-4.4, -2.2], "rot": 180 },
-      { "m": "ken-commercial/building-c", "at": [-2.31, -2.354], "rot": 180 },
-      { "m": "ken-commercial/building-h", "at": [-0.22, -2.266], "rot": 180 },
-      { "m": "ken-commercial/building-d", "at": [1.815, -2.145], "rot": 180 },
-      { "m": "ken-commercial/building-b", "at": [3.96, -2.2], "rot": 180 },
-      { "m": "ken-commercial/building-e", "at": [-3.3, 2.266] },
-      { "m": "ken-commercial/skyscraper-a", "at": [2.86, 2.651] }
+      { "m": "ken-commercial/building-1", "at": [-4.4, -2.2], "rot": 180 },
+      { "m": "ken-commercial/building-3", "at": [-2.31, -2.354], "rot": 180 },
+      { "m": "ken-commercial/building-8", "at": [-0.22, -2.266], "rot": 180 },
+      { "m": "ken-commercial/building-4", "at": [1.815, -2.145], "rot": 180 },
+      { "m": "ken-commercial/building-2", "at": [3.96, -2.2], "rot": 180 },
+      { "m": "ken-commercial/building-5", "at": [-3.3, 2.266] },
+      { "m": "ken-commercial/skyscraper-1", "at": [2.86, 2.651] }
     ],
     "street": [
       { "m": "ken-roads/light-square", "at": [-3.355, -0.88], "y": 0.044, "rot": 90 },
