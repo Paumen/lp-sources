@@ -42,10 +42,10 @@
       { "m": "ken-arcade/cash-register", "at": [0, -4.5] },
       { "m": "sq-cards/glass-counter", "at": [-0.81, -4.41] },
       { "m": "sq-cards/glass-counter", "at": [0.81, -4.41] },
-      { "m": "kay-mixed/plushie-chicken-a", "at": [-1.0, -4.41], "y": 0.5, "rot": 20 },
+      { "m": "kay-mixed/plushie-chicken-1", "at": [-1.0, -4.41], "y": 0.5, "rot": 20 },
       { "m": "kay-mixed/puzzle-cube-center", "at": [-0.62, -4.41], "y": 0.5, "rot": 15 },
       { "m": "sq-cards/trophy", "at": [0.62, -4.41], "y": 0.5 },
-      { "m": "kay-mixed/plushie-chicken-b", "at": [1.0, -4.41], "y": 0.5, "rot": -20 },
+      { "m": "kay-mixed/plushie-chicken-2", "at": [1.0, -4.41], "y": 0.5, "rot": -20 },
       { "m": "sq-arcade/ticket-eater", "at": [-1.5, -4.4] },
       { "m": "sq-arcade/ticket-eater", "at": [1.5, -4.4] },
       { "m": "ken-arcade/prize-wheel", "at": [-2.15, -4.3] },
@@ -147,8 +147,8 @@
       { "m": "sq-cinema/exit-sign", "at": [0, 5.655], "y": 1.2, "rot": 180, "wall": "south" },
       { "m": "sq-arcade/arcade-bin", "at": [-1.75, 4.75], "rot": 90 },
       { "m": "kay-platformer/sign-caution", "at": [-1.25, 2.6], "rot": 30 },
-      { "m": "rgp-asia/fence-rope-a", "at": [2.05, 4.55], "rot": 90 },
-      { "m": "rgp-asia/fence-rope-b", "at": [2.85, 4.55], "rot": 90 }
+      { "m": "rgp-asia/fence-rope-1", "at": [2.05, 4.55], "rot": 90 },
+      { "m": "rgp-asia/fence-rope-2", "at": [2.85, 4.55], "rot": 90 }
     ],
     "claw-island": [
       { "m": "ken-arcade/claw-machine", "at": [-0.32, 0.93] },
