@@ -30,7 +30,7 @@
   "zones": {
     "prize-counter": [
       { "m": "sq-bowling/trophy-case", "at": [-2.05, -5.6] },
-      { "m": "kay-mixed/instant-camera-a", "at": [-2.05, -5.55], "y": 0.9, "rot": 15 },
+      { "m": "kay-mixed/instant-camera-b", "at": [-2.05, -5.55], "y": 0.9, "rot": 15 },
       { "m": "sq-cards/display-tower", "at": [-1.45, -5.57] },
       { "m": "sq-arcade/prize-wall", "at": [-0.85, -5.59] },
       { "m": "ken-arcade/prize-shelf", "at": [0, -5.51] },
@@ -128,7 +128,7 @@
       { "m": "sq-cards/play-stool", "at": [-2.8, 4.22], "rot": 180 },
       { "m": "sq-cards/play-stool", "at": [-2.2, 4.22], "rot": 180 },
       { "m": "ken-food/burger-cheese", "at": [-4.4, 3.55], "y": 0.4 },
-      { "m": "ken-food/soda", "at": [-4.15, 3.5], "y": 0.4 },
+      { "m": "ken-food/soda-cup", "at": [-4.15, 3.5], "y": 0.4 },
       { "m": "ken-food/hot-dog", "at": [-3.8, 3.88], "y": 0.4, "rot": 160 },
       { "m": "isa-bakery/cup-takeaway", "at": [-4.05, 3.9], "y": 0.4 },
       { "m": "ken-food/sundae", "at": [-2.8, 3.55], "y": 0.4 },

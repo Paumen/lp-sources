@@ -19,15 +19,15 @@
       { "m": "ken-commercial/skyscraper-1", "at": [2.86, 2.651] }
     ],
     "street": [
-      { "m": "ken-roads/light-square", "at": [-3.355, -0.88], "y": 0.044, "rot": 90 },
-      { "m": "ken-roads/light-square", "at": [2.816, -0.88], "y": 0.044, "rot": 90 },
+      { "m": "ken-roads/street-light-square", "at": [-3.355, -0.88], "y": 0.044, "rot": 90 },
+      { "m": "ken-roads/street-light-square", "at": [2.816, -0.88], "y": 0.044, "rot": 90 },
       { "m": "ken-roads/traffic-light", "at": [1.375, 0.968], "y": 0.044 },
       { "m": "ken-car/traffic-cone", "at": [-0.55, 5.28], "y": 0.044 },
       { "m": "ken-car/traffic-cone", "at": [0.55, 5.28], "y": 0.044 }
     ],
     "cars": [
       { "m": "rgs-vehicles/bus", "at": [-3.63, 0.517], "y": 0.044, "rot": 90 },
-      { "m": "kay-city/car-police", "at": [2.53, 0.495], "y": 0.044, "rot": 90 },
+      { "m": "kay-city/police-car", "at": [2.53, 0.495], "y": 0.044, "rot": 90 },
       { "m": "rgs-vehicles/ambulance", "at": [4.565, 0.495], "y": 0.044, "rot": 90 },
       { "m": "ken-car/van", "at": [-4.4, -0.495], "y": 0.044, "rot": -90 },
       { "m": "quat-cars/taxi", "at": [-2.2, -0.495], "y": 0.044, "rot": -90 },
@@ -36,7 +36,7 @@
       { "m": "ken-racing/race-car-red", "at": [0.506, 2.42], "y": 0.044, "rot": 180 },
       { "m": "quat-cars/suv", "at": [0.495, 4.29], "y": 0.044, "rot": 180 },
       { "m": "ken-proto/vehicle", "at": [-0.528, 2.09], "y": 0.044 },
-      { "m": "kay-city/car-station-wagon", "at": [-0.495, 4.07], "y": 0.044, "rot": 180 }
+      { "m": "kay-city/station-wagon", "at": [-0.495, 4.07], "y": 0.044, "rot": 180 }
     ]
   }
 }
