@@ -20,7 +20,7 @@
     "walls": {
       "scale": 1.5,
       "parts": { "w": "ken-arcade/wall", "d": "ken-arcade/wall-door", "n": "ken-arcade/wall-window" },
-      "corner": "ken-arcade/column",
+      "corner": "ken-arcade/pillar",
       "north": "wwwwwwww",
       "east": "wwwwwwww",
       "south": "wnwddwnw",
