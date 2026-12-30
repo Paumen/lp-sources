@@ -16,7 +16,7 @@
       { "m": "ken-commercial/shop-roof-terrace", "at": [1.815, -2.145], "rot": 180 },
       { "m": "ken-commercial/apartment-balcony", "at": [3.96, -2.2], "rot": 180 },
       { "m": "ken-commercial/office-wide", "at": [-3.3, 2.266] },
-      { "m": "ken-commercial/skyscraper-1", "at": [2.86, 2.651] }
+      { "m": "ken-commercial/skyscraper-short", "at": [2.86, 2.651] }
     ],
     "street": [
       { "m": "ken-roads/street-light-square", "at": [-3.355, -0.88], "y": 0.044, "rot": 90 },
@@ -35,7 +35,7 @@
       { "m": "quat-cars/car", "at": [4.4, -0.495], "y": 0.044, "rot": -90 },
       { "m": "ken-racing/race-car-red", "at": [0.506, 2.42], "y": 0.044, "rot": 180 },
       { "m": "quat-cars/suv", "at": [0.495, 4.29], "y": 0.044, "rot": 180 },
-      { "m": "ken-proto/vehicle", "at": [-0.528, 2.09], "y": 0.044 },
+      { "m": "ken-proto/toy-car", "at": [-0.528, 2.09], "y": 0.044 },
       { "m": "kay-city/station-wagon", "at": [-0.495, 4.07], "y": 0.044, "rot": 180 }
     ]
   }
