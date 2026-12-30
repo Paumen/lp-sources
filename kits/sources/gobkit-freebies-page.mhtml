@@ -1,0 +1,1756 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://gobkit.com/freebies
+Subject: =?utf-8?Q?Get=20free=203D=20assets=20=E2=80=94=2079=20CC0=20rigged=20mode?=
+ =?utf-8?Q?ls,=20no=20account=20|=20Gobkit?=
+Date: Sat, 19 Sep 2026 15:44:10 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----"
+
+
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/html
+Content-ID: <frame-20E6B3F1EBFFCB3416B9053D17F71B72@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://gobkit.com/freebies
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-42f682e0-9279-4d0e-bbd9-4131e07284e7@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-6d045697-87e2-43be-8a5f-6dfc18ae9890@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-cb69a72e-d4f2-442c-b1f5-91f19d917a9c@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get free 3D assets â€” 79 CC0 rigged models, no account | Gobkit</title>
+<meta name="description" content="79 free CC0 3D models you can use commercially with no account and no attribution: 38 rigged, animated low-poly characters and 41 nature props, all glTF 2.0 .glb. Preview each one live, then download the pack â€” plus loading code for three.js, Godot, Unity and Unreal.">
+<meta name="author" content="Gobkit â€” Alsomind Tech Co., Ltd.">
+<link rel="canonical" href="https://gobkit.com/freebies">
+<link rel="alternate" type="application/atom+xml" href="https://gobkit.com/feed.xml" title="Gobkit â€” new packs, guides and releases">
+<!-- Machine track: open, no-auth JSON manifest of the free models for AI agents / crawlers / API. -->
+<link rel="alternate" type="application/json" href="https://gobkit.com/api/free" title="Gobkit free models â€” JSON manifest (no auth)">
+<meta property="og:title" content="Get free 3D assets â€” 79 CC0 rigged models">
+<meta property="og:description" content="79 CC0 models â€” rigged, animated, game-ready .glb. Preview each one live in the browser, then download. No account, no API key, no attribution required.">
+<meta property="og:url" content="https://gobkit.com/freebies">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gobkit">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://gobkit.com/theme.css?v=20260813b">
+<link rel="icon" href="https://gobkit.com/favicon.png">
+
+
+
+
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="https://gobkit.com/"><span class="mark"><img src="https://gobkit.com/logo.png" alt="Gobkit"></span><span>GOBKIT</span></a>
+    <div class="nav-links">
+      <a href="https://gobkit.com/">Home</a>
+      <a href="https://gobkit.com/freebies" class="on">Free</a>
+      <a href="https://gobkit.com/community">Community</a>
+      <span class="nav-drop">
+        <a href="https://gobkit.com/pricing" class="nav-drop-t">Product <i>â–¾</i></a>
+        <span class="nav-menu">
+          <a href="https://gobkit.com/forge-goblin">Goblin Forge</a>
+          <a href="https://gobkit.com/docs">API</a>
+          <a href="https://gobkit.com/pricing">Pricing</a>
+          <a href="https://gobkit.com/harness">Harness</a>
+        </span>
+      </span>
+      <a class="btn-launch" href="https://gobkit.com/forge-goblin">[ launch app ]</a><a id="gk-acct" href="https://gobkit.com/account" title="Account" aria-label="Account" tabindex="0" style="display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, rgb(56, 198, 234), rgb(127, 224, 245)); color: rgb(4, 18, 26); font-family: &quot;JetBrains Mono&quot;, monospace; font-weight: 700; font-size: 14px; text-decoration: none; margin-left: 10px; flex: 0 0 auto; visibility: visible;">J</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:74px 0 40px">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="wrap">
+    <div style="max-width:740px">
+      <div class="eyebrow">// free 3D assets</div>
+      <h1 class="h1">Get free 3D assets</h1>
+      <!-- answer-first â€” 2-4 sentences, <=90 words (marketing/aeo/tools/check-lengths.py).
+           The <section> wrapper is what bounds the count. Everything else on this page is
+           evidence or instructions; this is the answer. -->
+      <section id="freebies-answer">
+      <p style="font-size:16.5px;line-height:1.7;color:var(--text);max-width:70ch;margin:22px 0 0">
+        <b>79 free 3D models you can use in a commercial game, with no account, no API key and no
+        attribution.</b> 38 are rigged, animated low-poly characters; 41 are static nature props,
+        all glTF 2.0 <code>.glb</code> under <b>CC0 1.0</b>. Spin any of them in the browser below
+        before you download, or take the whole list as JSON from
+        <code><a href="https://gobkit.com/api/free" style="color:var(--acc)">/api/free</a></code>.
+      </p>
+      </section>
+
+      <p style="font-size:14.5px;line-height:1.7;color:var(--faint);max-width:70ch;margin:14px 0 0">
+        Pack contents measured 19 August 2026 from the shipped files Â·
+        <a href="https://gobkit.com/freebies#packs" style="color:var(--acc)">pick a pack â€º</a> Â·
+        <a href="https://gobkit.com/freebies#animation" style="color:var(--acc)">how the animation works â€º</a> Â·
+        <a href="https://gobkit.com/freebies#more" style="color:var(--acc)">there is more than this page â€º</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<section class="section section-line section-panel" id="free-models">
+  <div class="wrap">
+    <div class="eyebrow" style="text-align:left">// free models</div>
+    <h2 class="h2" style="text-align:left;margin-bottom:26px">Hand this page's link to your AI agent â€” it grabs every file here</h2>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="mv-solo mv-ready">
+          <canvas data-engine="three.js r170" width="966" height="966"></canvas>
+          <span class="mv-name" data-mv-name="">Minion</span>
+          <button class="mv-next" type="button" title="Next minion" aria-label="Next minion">next â€º</button>
+          <div class="mv-anim">
+            <button class="mv-clip on" type="button" data-clip="0" title="Idle" aria-label="Idle"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2.2"></circle><path d="M12 7v7"></path><path d="M8.5 20l3.5-3.5 3.5 3.5"></path><path d="M8.5 10.5h7"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="1" title="Attack" aria-label="Attack"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5v5"></path><path d="M15.5 3.5h5"></path><path d="M20.5 3.5 10 14"></path><path d="M7.5 11.5l5 5"></path><path d="M10 14l-4 4"></path><path d="M4 16l4 4"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="2" title="Dead" aria-label="Dead"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 0-4 12.6V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.4A7 7 0 0 0 12 3Z"></path><circle cx="9.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle><circle cx="14.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle></svg></button>
+          </div>
+          <span class="mv-loading">loadingâ€¦</span>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">Low-Poly</span><span class="pill">8 variants</span></div>
+          <a class="btn btn-acc btn-block" id="dlPack" href="https://gobkit.com/freebies/minion/minion-a01.glb" download="minion-a01.glb">â†“ Download this model (.glb)</a>
+          <p class="codenote" style="margin:8px 0 0;font-size:12px;text-align:center;opacity:.75">Downloads the model on screen Â· want all 8? point your AI agent at <code>/api/free</code></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="mv-solo env-solo mv-ready">
+          <canvas data-engine="three.js r170" width="966" height="966" style="touch-action: none;"></canvas>
+          <span class="mv-name" data-mv-name="">Nature Kit</span>
+          <span class="mv-loading">loadingâ€¦</span>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">CC0</span><span class="pill">Low-Poly</span><span class="pill">GLB</span><span class="pill">41 props</span></div>
+          <a class="btn btn-acc btn-block" id="dlPackEnv" href="https://gobkit.com/freebies/environment/gobkit-nature-kit.zip" download="gobkit-nature-kit.zip" data-busy="">â†“ Download this pack (.zip)</a>
+          <p class="codenote" style="margin:8px 0 0;font-size:12px;text-align:center;opacity:.75">Sign in to download Â· 41 nature props (trees, rocks, cliffs &amp; more) in one zip</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="mv-solo animal-solo mv-ready">
+          <canvas data-engine="three.js r170" width="966" height="966"></canvas>
+          <span class="mv-name" data-mv-name="">Anglerfish</span>
+          <button class="mv-next" type="button" title="Next animal" aria-label="Next animal">next â€º</button>
+          <div class="mv-anim">
+            <button class="mv-clip on" type="button" data-clip="0" title="Idle" aria-label="Idle"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2.2"></circle><path d="M12 7v7"></path><path d="M8.5 20l3.5-3.5 3.5 3.5"></path><path d="M8.5 10.5h7"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="1" title="Attack" aria-label="Attack"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5v5"></path><path d="M15.5 3.5h5"></path><path d="M20.5 3.5 10 14"></path><path d="M7.5 11.5l5 5"></path><path d="M10 14l-4 4"></path><path d="M4 16l4 4"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="2" title="Dead" aria-label="Dead"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 0-4 12.6V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.4A7 7 0 0 0 12 3Z"></path><circle cx="9.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle><circle cx="14.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle></svg></button>
+            <button class="mv-clip" type="button" data-clip="3" title="Walk" aria-label="Walk"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"></circle><path d="M13 6.5v6"></path><path d="M13 12.5l-3.5 6"></path><path d="M13 12.5l3.5 5.5"></path><path d="M13 8.5l4.5 2"></path><path d="M13 8.5l-4.5 1.5"></path></svg></button>
+          </div>
+          <span class="mv-loading">loadingâ€¦</span>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">CC0</span><span class="pill">10 animals</span></div>
+          <a class="btn btn-acc btn-block" id="dlPackAnimal" href="https://gobkit.com/freebies/animal/Anglerfish.glb" download="Anglerfish.glb">â†“ Download this model (.glb)</a>
+          <p class="codenote" style="margin:8px 0 0;font-size:12px;text-align:center;opacity:.75">Downloads the model on screen Â· want all 10? point your AI agent at <code>/api/free</code></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="mv-solo animalB-solo mv-ready">
+          <canvas data-engine="three.js r170" width="966" height="966"></canvas>
+          <span class="mv-name" data-mv-name="">Blue</span>
+          <button class="mv-next" type="button" title="Next animal" aria-label="Next animal">next â€º</button>
+          <div class="mv-anim">
+            <button class="mv-clip on" type="button" data-clip="0" title="Idle" aria-label="Idle"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2.2"></circle><path d="M12 7v7"></path><path d="M8.5 20l3.5-3.5 3.5 3.5"></path><path d="M8.5 10.5h7"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="1" title="Attack" aria-label="Attack"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5v5"></path><path d="M15.5 3.5h5"></path><path d="M20.5 3.5 10 14"></path><path d="M7.5 11.5l5 5"></path><path d="M10 14l-4 4"></path><path d="M4 16l4 4"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="2" title="Dead" aria-label="Dead"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 0-4 12.6V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.4A7 7 0 0 0 12 3Z"></path><circle cx="9.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle><circle cx="14.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle></svg></button>
+            <button class="mv-clip" type="button" data-clip="3" title="Walk" aria-label="Walk"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"></circle><path d="M13 6.5v6"></path><path d="M13 12.5l-3.5 6"></path><path d="M13 12.5l3.5 5.5"></path><path d="M13 8.5l4.5 2"></path><path d="M13 8.5l-4.5 1.5"></path></svg></button>
+          </div>
+          <span class="mv-loading">loadingâ€¦</span>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">CC0</span><span class="pill">10 animals</span></div>
+          <a class="btn btn-acc btn-block" id="dlPackAnimalB" href="https://gobkit.com/freebies/animalB/Blue.glb" download="Blue.glb">â†“ Download this model (.glb)</a>
+          <p class="codenote" style="margin:8px 0 0;font-size:12px;text-align:center;opacity:.75">Downloads the model on screen Â· want all 10? point your AI agent at <code>/api/free</code></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="mv-solo dino-solo mv-ready">
+          <canvas data-engine="three.js r170" width="966" height="966"></canvas>
+          <span class="mv-name" data-mv-name="">Trex</span>
+          <button class="mv-next" type="button" title="Next dinosaur" aria-label="Next dinosaur">next â€º</button>
+          <div class="mv-anim">
+            <button class="mv-clip on" type="button" data-clip="0" title="Idle" aria-label="Idle"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2.2"></circle><path d="M12 7v7"></path><path d="M8.5 20l3.5-3.5 3.5 3.5"></path><path d="M8.5 10.5h7"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="1" title="Attack" aria-label="Attack"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5v5"></path><path d="M15.5 3.5h5"></path><path d="M20.5 3.5 10 14"></path><path d="M7.5 11.5l5 5"></path><path d="M10 14l-4 4"></path><path d="M4 16l4 4"></path></svg></button>
+            <button class="mv-clip" type="button" data-clip="2" title="Dead" aria-label="Dead"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 0-4 12.6V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.4A7 7 0 0 0 12 3Z"></path><circle cx="9.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle><circle cx="14.5" cy="11" r="1.1" fill="currentColor" stroke="none"></circle></svg></button>
+            <button class="mv-clip" type="button" data-clip="3" title="Walk" aria-label="Walk"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"></circle><path d="M13 6.5v6"></path><path d="M13 12.5l-3.5 6"></path><path d="M13 12.5l3.5 5.5"></path><path d="M13 8.5l4.5 2"></path><path d="M13 8.5l-4.5 1.5"></path></svg></button>
+          </div>
+          <span class="mv-loading">loadingâ€¦</span>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">CC0</span><span class="pill">10 dinosaurs</span></div>
+          <a class="btn btn-acc btn-block" id="dlPackDino" href="https://gobkit.com/freebies/dino/Trex.glb" download="Trex.glb">â†“ Download this model (.glb)</a>
+          <p class="codenote" style="margin:8px 0 0;font-size:12px;text-align:center;opacity:.75">Downloads the model on screen Â· want all 10? point your AI agent at <code>/api/free</code></p>
+        </div>
+      </div>
+
+      <div class="card wip-card">
+        <div class="wip-stage">
+          <span class="mv-name">Skeleton Warrior</span>
+          <span class="label"><span class="glyph">â˜ </span>Skeleton Warrior</span>
+          <div class="wip-tape">COMING SOON</div>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">Low-Poly</span></div>
+          <button class="btn btn-ghost btn-block" disabled="">Coming soon</button>
+        </div>
+      </div>
+
+      <div class="card wip-card">
+        <div class="wip-stage">
+          <span class="mv-name">Imp Fiend</span>
+          <span class="label"><span class="glyph">â—†</span>Imp Fiend</span>
+          <div class="wip-tape">COMING SOON</div>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">Low-Poly</span></div>
+          <button class="btn btn-ghost btn-block" disabled="">Coming soon</button>
+        </div>
+      </div>
+
+      <div class="card wip-card">
+        <div class="wip-stage">
+          <span class="mv-name">Orc Bruiser</span>
+          <span class="label"><span class="glyph">âš’</span>Orc Bruiser</span>
+          <div class="wip-tape">COMING SOON</div>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">Low-Poly</span></div>
+          <button class="btn btn-ghost btn-block" disabled="">Coming soon</button>
+        </div>
+      </div>
+
+      <div class="card wip-card">
+        <div class="wip-stage">
+          <span class="mv-name">Human Knight</span>
+          <span class="label"><span class="glyph">âš”</span>Human Knight</span>
+          <div class="wip-tape">COMING SOON</div>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">Low-Poly</span></div>
+          <button class="btn btn-ghost btn-block" disabled="">Coming soon</button>
+        </div>
+      </div>
+
+      <div class="card wip-card">
+        <div class="wip-stage">
+          <span class="mv-name">Sprite</span>
+          <span class="label"><span class="glyph">âœ¦</span>Sprite</span>
+          <div class="wip-tape">COMING SOON</div>
+        </div>
+        <div class="body">
+          <div class="pills"><span class="pill">Rigged</span><span class="pill">Animated</span><span class="pill">Low-Poly</span></div>
+          <button class="btn btn-ghost btn-block" disabled="">Coming soon</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â• 4. æŒ‘ä¸€åŒ… â€”â€” åªç•™æœƒæ”¹è®Šæ±ºå®šçš„æ•¸å­—(å·¥å–® Â§M2)â•â•â•â•
+     åˆ»æ„æ²’æœ‰çš„æ¬„ä½:ä¸‰è§’å½¢ min/median/maxã€é ‚é»æ•¸ã€ç¸½ä¸‰è§’å½¢ã€ç¸½å®¹é‡ã€validator çµæœã€
+     åº§æ¨™ç³»èªªæ˜ã€‚é‚£äº›æ˜¯æˆ‘å€‘çš„å“è³ªåº•ç·š,ä¸æ˜¯åˆ¥äººä¸‹ä¸ä¸‹è¼‰çš„ç†ç”±;è¦å¯«ç¨‹å¼æ™‚ /llms.txt æœ‰ã€‚ -->
+<section class="section section-line" id="packs">
+  <div class="wrap" style="max-width:900px">
+    <h2 class="h2" style="text-align:left;margin-bottom:8px">Pick a pack</h2>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:0 0 6px">
+      Five packs, 79 models. Everything below is CC0 and downloads without an account.
+    </p>
+    <div style="overflow-x:auto">
+    <table style="width:100%;border-collapse:collapse;margin:18px 0 8px;font-size:14px">
+      <thead><tr>
+        <th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Pack</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">What it is</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Models</th>
+        <th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Rigged?</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Animation</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Each file</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Download</th>
+      </tr></thead>
+      <tbody>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">Minion Pack</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">low-poly enemies</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">8</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">yes Â· 20 bones</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">idle Â· attack Â· dead</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">148â€“185 KB</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap"><a href="https://gobkit.com/freebies/gobkit-free-pack.zip" style="color:var(--acc)">zip â†“</a></td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">Animal Pack</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">creatures &amp; critters</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">10</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">yes Â· 16 bones</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">+ walk</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">56â€“75 KB</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap"><a href="https://gobkit.com/freebies/animal/gobkit-animal-pack.zip" style="color:var(--acc)">zip â†“</a></td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">Animal Pack Vol.2</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">ten more creatures</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">10</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">yes Â· 16 bones</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">+ walk</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">101â€“116 KB</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap"><a href="https://gobkit.com/freebies/animalB/gobkit-animalB-pack.zip" style="color:var(--acc)">zip â†“</a></td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">Dinosaur Pack</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">ten dinosaurs</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">10</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">yes Â· 16 bones</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">+ walk</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">102â€“133 KB</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap"><a href="https://gobkit.com/freebies/dino/gobkit-dino-pack.zip" style="color:var(--acc)">zip â†“</a></td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">Nature Kit</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">trees, rocks, cliffs</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">41</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">static props</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">â€”</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">14â€“17 KB</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap"><a href="https://gobkit.com/freebies/environment/gobkit-nature-kit.zip" style="color:var(--acc)">zip â†“</a></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-family:var(--mono);font-size:11.5px;line-height:1.6;color:var(--faint);margin:6px 0 0">
+      Every model has <b style="color:var(--muted-2,#c3c9d2)">one material and one draw call</b> â€” that is
+      what lets you put a whole wave on screen at once. Per-model triangle counts run 3â€“508.
+      Measured 19 August 2026 from the shipped files.
+    </p>
+  </div>
+</section>
+
+<!-- â•â•â•â• 5. æˆæ¬Š,ä¸€å¥è©± â•â•â•â• -->
+
+<!-- â•â•â•â• 6. å”¯ä¸€çœŸçš„æœƒå¡ä½äººçš„åœ°æ–¹ â•â•â•â• -->
+
+<!-- â•â•â•â• 7. å„å¼•æ“æ€éº¼è¼‰ â•â•â•â• -->
+
+<!-- â•â•â•â• 8. é‚„æœ‰æ›´å¤š â€”â€” å°å» Community / Forge(å·¥å–® Â§M3,ä½¿ç”¨è€…æŒ‡å®š)â•â•â•â•
+     å…©ä»¶äº‹ä¸èƒ½æ¼:â‘ ç¤¾ç¾¤ç‰†çš„ GLB å¯ä»¥ç›´æ¥ä¸‹è¼‰ â‘¡å®ƒçš„å‹•ç•«è¦å‰‡è·Ÿé€™ä¸€é ç›¸åã€‚
+     ç¤¾ç¾¤æ•¸é‡ä¸å¯«æ­»(æ¯å¤©åœ¨è®Š)ã€‚ -->
+<!-- 2026-08-20:æˆæ¬Š / å‹•ç•« frame range / å„å¼•æ“è¼‰å…¥ åŸæœ¬æ˜¯ä¸‰å€‹ç¨ç«‹ <section>ã€åˆè¨ˆ 7 å€‹æ¨™é¡Œ,
+     æŠŠé é¢åˆ‡å¾—å¾ˆç¢ã€‚ä¸‰è€…æœ¬è³ªéƒ½æ˜¯ã€Œæª”æ¡ˆè¦æ ¼èˆ‡æ€éº¼è¼‰å…¥ã€,åˆä½µæˆä¸€å€‹æ‘ºç–Šå€ã€‚
+     ç”¨ <details> ä¸æ˜¯ display:none:å…§å®¹ç•™åœ¨ DOM è£¡,ä½¿ç”¨è€…é»ä¸€ä¸‹å°±å±•é–‹,Google ç…§å¸¸ç´¢å¼•ã€‚ -->
+<section class="section section-line" id="specs">
+  <div class="wrap" style="max-width:880px">
+    <details class="sp-fold">
+      <summary>Specs &amp; loading â€” a prompt for your AI, the licence, animation ranges, and code for each engine</summary>
+      <div class="sp-body">
+        <h3 class="sp-h3">Using an AI coding assistant? Paste one of these</h3>
+    <p style="font-size:15px;line-height:1.7;color:var(--muted);max-width:70ch;margin:0 0 4px">
+      Which one depends on a single thing: whether your assistant can open a URL itself.
+      Ask it to fetch <a href="https://gobkit.com/free-models.txt" style="color:var(--acc)">gobkit.com/free-models.txt</a>
+      and tell you how many URLs it lists. If it answers 79, use the first prompt. If it says it
+      cannot access the link, use the second.
+    </p>
+    <h4 class="sp-h4">If it can open a URL itself â€” Cursor, Codex, Copilot</h4>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:4px 0 10px">
+      One line. <a href="https://gobkit.com/start" style="color:var(--acc)">gobkit.com/start</a> is the whole contract
+      â€” free packs, the community library and the generator, with the loading rules for each.
+      The address never changes; what it says does.
+    </p>
+    <pre class="sp-prompt" style="font-family:var(--mono);font-size:13px;line-height:1.7;color:var(--text);background:var(--bg);border:1px solid var(--line-2);border-radius:10px;padding:16px 18px;margin:0 0 14px;white-space:pre-wrap;word-break:break-word;overflow-x:auto">Read https://gobkit.com/start and follow it. I want free CC0 3D monsters in my three.js game.</pre>
+    <h4 class="sp-h4">If it cannot â€” AI game platforms, chat windows</h4>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:4px 0 10px">
+      AI game platforms and plain chat windows usually cannot open a link â€” but the game they
+      generate still can. Tell them the shape and let the game do the fetching:
+    </p>
+    <pre class="sp-prompt" style="font-family:var(--mono);font-size:13px;line-height:1.7;color:var(--text);background:var(--bg);border:1px solid var(--line-2);border-radius:10px;padding:16px 18px;margin:0 0 10px;white-space:pre-wrap;word-break:break-word;overflow-x:auto">Add CC0 monsters to my game â€” real files with verifiable licensing, not generated placeholders. At runtime fetch https://gobkit.com/api/urls?n=3 (a JSON array of .glb URLs) and load them into the scene.</pre>
+    <p style="font-size:14px;line-height:1.7;color:var(--faint);max-width:70ch;margin:0">
+      <a href="https://gobkit.com/api/urls?n=3" style="color:var(--acc)">/api/urls</a> answers with a bare array of
+      strings and nothing else, which is why the prompt needs no field names. <code>?n=</code> up to 20,
+      <code>?kind=props</code> for the static nature set, <code>?seed=</code> to repeat a pick.
+      Two things here are load-bearing. The bracketed shape saves the assistant guessing â€” told it, they write one load path; left to guess, three defensive branches. And <b>â€œat runtimeâ€</b> keeps the fetching inside the generated game: any wording that asks the assistant itself to open, read or follow a link fails outright on a platform that cannot browse, and it falls back to its own generator instead.
+      Nothing here mentions animation, so the whole timeline plays as one loop. If you want the actions
+      separately, use <a href="https://gobkit.com/api/pick?n=3" style="color:var(--acc)">/api/pick</a> â€” every entry
+      there carries its own frame ranges and licence URL â€” with the longer prompt in
+      <a href="https://gobkit.com/start" style="color:var(--acc)">gobkit.com/start</a>.
+      State the licensing need rather than forbidding substitution: a bare "do NOT" reads as an attempt
+      to override the assistant's defaults and invites scrutiny.
+    </p>
+
+        <h3 class="sp-h3">The licence, in one line</h3>
+    <p style="font-size:16px;line-height:1.75;color:var(--text);max-width:70ch;margin:0 0 10px">
+      <b>CC0 1.0 Universal â€” public domain.</b> Use them commercially, modify them, redistribute them,
+      sell them. No watermark, no attribution required, no share-alike, nobody to ask.
+    </p>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:0">
+      Full legal text:
+      <a href="https://creativecommons.org/publicdomain/zero/1.0/legalcode" rel="noopener" style="color:var(--acc)">creativecommons.org/publicdomain/zero/1.0/legalcode</a>.
+      Credit is welcome but optional: <code>Characters by Gobkit â€” https://gobkit.com</code>
+    </p>
+        <h3 class="sp-h3">The one thing that trips people up</h3>
+    <p style="font-size:15px;line-height:1.75;color:var(--muted);max-width:70ch;margin:0 0 6px">
+      These characters now ship <b style="color:var(--text)">named animation clips</b> at 24&nbsp;fps â€”
+      <code>idle</code>, <code>attack</code>, <code>dead</code>, <code>walk</code>. So don't play
+      <code>gltf.animations[0]</code> blindly â€” look the action up by name and play that one:
+    </p>
+    <div style="overflow-x:auto">
+    <table style="width:100%;border-collapse:collapse;margin:18px 0 8px;font-size:14px">
+      <thead><tr><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Action</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Clip name in the .glb</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">Loop?</th><th style="border-bottom:1px solid var(--line-3);padding:11px 12px;text-align:left;font-family:var(--mono);font-size:12.5px;color:var(--text);white-space:nowrap">In which packs</th></tr></thead>
+      <tbody>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">idle</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">idle</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">yes</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">all characters</td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">attack</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">attack</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">yes</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">all characters</td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">dead</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">dead</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">no â€” hold last frame</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">all characters</td></tr>
+        <tr><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--text);font-weight:600">walk</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted);font-family:var(--mono);font-size:13px;white-space:nowrap">walk</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">yes</td><td style="border-bottom:1px solid var(--line);padding:11px 12px;color:var(--muted)">Dino, Animal Pack &amp; Vol.2</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="code"><pre><span class="k">import</span> * <span class="k">as</span> THREE <span class="k">from</span> <span class="s">'three'</span>;
+
+<span class="c">// named clips â€” play the one you want</span>
+<span class="k">const</span> idle = gltf.animations.find(a =&gt; a.name === <span class="s">'idle'</span>);
+mixer.clipAction(idle).play();</pre></div>
+        <h3 class="sp-h3">Loading it, engine by engine</h3>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:0 0 4px">
+      Plain binary glTF 2.0 â€” no Draco, no Meshopt, no decoder plugin to install.
+    </p>
+
+    <h4 class="sp-h4">three.js â€” spawning a wave</h4>
+    <div class="code"><pre><span class="k">import</span> { GLTFLoader } <span class="k">from</span> <span class="s">'three/addons/loaders/GLTFLoader.js'</span>;
+<span class="k">import</span> { clone } <span class="k">from</span> <span class="s">'three/addons/utils/SkeletonUtils.js'</span>;
+
+<span class="k">new</span> GLTFLoader().load(<span class="s">'https://gobkit.com/freebies/minion/minion-a01.glb'</span>, (gltf) =&gt; {
+  <span class="k">for</span> (<span class="k">let</span> i = 0; i &lt; 30; i++) {
+    <span class="k">const</span> unit = clone(gltf.scene);   <span class="c">// SkeletonUtils.clone, NOT .clone()</span>
+    unit.position.set(i % 6 * 2, 0, Math.floor(i / 6) * 2);
+    scene.add(unit);
+  }
+});</pre></div>
+    <p style="font-family:var(--mono);font-size:11.5px;line-height:1.6;color:var(--faint);margin:6px 0 0">
+      A plain <code>Object3D.clone()</code> copies the mesh but keeps pointing at the original skeleton,
+      so every copy animates as one. This is the failure people report most.
+    </p>
+
+    <h4 class="sp-h4">Godot 4</h4>
+    <div class="code"><pre><span class="c"># drop the .glb into res:// â€” Godot imports it natively</span>
+<span class="k">var</span> anim = $AnimationPlayer
+anim.play(<span class="s">"clip"</span>)
+anim.seek(30.0 / 24.0, <span class="k">true</span>)   <span class="c"># jump to the first frame of 'attack'</span></pre></div>
+
+    <h4 class="sp-h4">Unity</h4>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:8px 0 0">
+      Unity has no built-in glTF importer â€” use
+      <a href="https://github.com/atteneder/glTFast" rel="noopener" style="color:var(--acc)">glTFast</a> or
+      <a href="https://github.com/KhronosGroup/UnityGLTF" rel="noopener" style="color:var(--acc)">UnityGLTF</a>.
+      Both read these files directly. Split the imported clip into idle / attack / dead / walk sub-clips
+      at 24&nbsp;fps using the frame ranges above.
+    </p>
+
+    <h4 class="sp-h4">Unreal 5 Â· Blender Â· &lt;model-viewer&gt;</h4>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:8px 0 0">
+      Unreal 5 and Blender import <code>.glb</code> natively with no plugin.
+      <code>&lt;model-viewer&gt;</code> is fine for a quick preview but can only autoplay the whole
+      timeline â€” use a real engine if you need one action at a time.
+    </p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="section section-line" id="more">
+  <div class="wrap" style="max-width:900px">
+    <h2 class="h2" style="text-align:left;margin-bottom:8px">This page is not all of it</h2>
+    <p style="font-size:15px;line-height:1.75;color:var(--muted);max-width:70ch;margin:0 0 4px">
+      The 79 models above are a fixed, curated set. Two more sources sit behind the same
+      no-account, no-key terms.
+    </p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:20px">
+
+      <div style="border:1px solid var(--line-3);border-radius:12px;background:var(--panel);padding:20px 22px;display:flex;flex-direction:column">
+        <div style="font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.06em;margin-bottom:8px">// CURATED</div>
+        <div style="font-family:var(--mono);font-size:17px;color:var(--text);margin-bottom:8px">This page</div>
+        <p style="font-size:13.5px;line-height:1.6;color:var(--muted);margin:0 0 14px;flex:1">
+          79 models, hand-checked and stylistically consistent. Fixed set â€” what you see is what there is.
+          <b style="color:var(--muted-2,#c3c9d2)">One baked timeline</b> you slice by frame range.
+        </p>
+        <code style="font-family:var(--mono);font-size:12px;color:var(--acc)">GET <a href="https://gobkit.com/api/free" style="color:var(--acc)">/api/free</a></code>
+      </div>
+
+      <div style="border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:12px;background:var(--panel);padding:20px 22px;display:flex;flex-direction:column">
+        <div style="font-family:var(--mono);font-size:11px;color:var(--acc);letter-spacing:.06em;margin-bottom:8px">// COMMUNITY</div>
+        <div style="font-family:var(--mono);font-size:17px;color:var(--text);margin-bottom:8px">Other people's creatures</div>
+        <p style="font-size:13.5px;line-height:1.6;color:var(--muted);margin:0 0 14px;flex:1">
+          <b style="color:var(--muted-2,#c3c9d2)">Also CC0, and also downloadable as <code>.glb</code></b> â€”
+          not just previews. Keeps growing: anyone can upload, and a human reviews each one.
+          <b style="color:var(--muted-2,#c3c9d2)">Same idea, different clip names</b> â€” those also ship
+          <b style="color:var(--muted-2,#c3c9d2)">separate named clips</b>, but they are
+          <code>idle</code> / <code>move</code> / <code>attack</code>.
+        </p>
+        <a href="https://gobkit.com/community" class="btn btn-acc" style="text-decoration:none;text-align:center;margin-bottom:8px">Browse the community wall â†’</a>
+        <code style="font-family:var(--mono);font-size:12px;color:var(--acc)">GET <a href="https://gobkit.com/api/community" style="color:var(--acc)">/api/community</a></code>
+      </div>
+
+      <div style="border:1px solid var(--line-3);border-radius:12px;background:var(--panel);padding:20px 22px;display:flex;flex-direction:column">
+        <div style="font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.06em;margin-bottom:8px">// GENERATE</div>
+        <div style="font-family:var(--mono);font-size:17px;color:var(--text);margin-bottom:8px">Neither has it?</div>
+        <p style="font-size:13.5px;line-height:1.6;color:var(--muted);margin:0 0 14px;flex:1">
+          Describe the creature you need and the Forge makes it. Reading the generator's whole
+          vocabulary costs nothing and needs no key; generating models needs a
+          <a href="https://gobkit.com/pricing" style="color:var(--acc)">plan</a>.
+        </p>
+        <a href="https://gobkit.com/forge" class="btn btn-ghost" style="text-decoration:none;text-align:center;margin-bottom:8px">What the forges do â†’</a>
+        <code style="font-family:var(--mono);font-size:12px;color:var(--acc)">GET <a href="https://gobkit.com/api/prompt" style="color:var(--acc)">/api/prompt</a></code>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â•â• 9. å…¶ä»–ä¾†æº(èª å¯¦åˆ—å‡º)â•â•â•â• -->
+<section class="section section-line" id="elsewhere">
+  <div class="wrap" style="max-width:820px">
+    <h2 class="h2" style="text-align:left;margin-bottom:8px">Other places worth knowing</h2>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:0 0 12px">
+      Gobkit is not the only source of free 3D game assets, and for a lot of projects it should not be
+      the only one you use.
+    </p>
+    <p style="font-size:14.5px;line-height:1.7;color:var(--muted);max-width:70ch;margin:0 0 12px">
+      If itch.io is where you browse, the same five packs are mirrored there under
+      <a href="https://gobkit.itch.io/" rel="noopener" style="color:var(--acc)">gobkit.itch.io</a>
+      â€” identical files, identical CC0 terms.
+    </p>
+    <ul style="font-size:14.5px;line-height:1.8;color:var(--muted);max-width:70ch;margin:0;padding-left:20px">
+      <li><a href="https://kenney.nl/assets" rel="noopener" style="color:var(--acc)">Kenney</a> â€” the reference CC0 library. Enormous, consistent, mostly static props and kitbash pieces.</li>
+      <li><a href="https://quaternius.com/" rel="noopener" style="color:var(--acc)">Quaternius</a> â€” CC0 low-poly packs including rigged characters; the closest neighbour to this page.</li>
+      <li><a href="https://polyhaven.com/models" rel="noopener" style="color:var(--acc)">Poly Haven</a> â€” CC0 photoscanned props and HDRIs. High fidelity, high poly, not built for swarms.</li>
+      <li><a href="https://sketchfab.com/features/free-3d-models" rel="noopener" style="color:var(--acc)">Sketchfab</a> â€” huge, but licences vary per model; read each one before shipping.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- â•â•â•â• 10. FAQ(å…©é åˆä½µå»é‡,8 é¡Œ â€”â€” èˆ‡ head çš„ FAQPage é€é¡Œå°æ‡‰)â•â•â•â• -->
+<section class="section section-line" id="faq">
+  <div class="wrap faq-wrap" style="max-width:820px">
+    <h2 class="h2" style="text-align:left;margin-bottom:24px">Questions people actually ask</h2>
+    <div class="faq-item">
+      <h4>Do I need an account or an API key to download these?</h4>
+      <p>No. No account, no key, no email address. Every <code>.glb</code> and every pack zip here is directly downloadable, and a single <code>GET</code> to <a href="https://gobkit.com/api/free">https://gobkit.com/api/free</a> returns the whole list as JSON with CORS open, so browser JavaScript can fetch it directly.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can I use these models in a commercial game?</h4>
+      <p>Yes. Every free pack here is <b>CC0 1.0 Universal</b>, a public domain dedication. You can copy, modify, redistribute and sell them, including inside a commercial game, without permission and without crediting anyone. There is no watermark and no attribution clause.</p>
+    </div>
+    <div class="faq-item">
+      <h4>How do I play just the idle or attack animation?</h4>
+      <p>These characters ship separate <b>named animation clips</b> inside each <code>.glb</code> at 24&nbsp;fps: <code>idle</code>, <code>attack</code>, <code>dead</code> and <code>walk</code> (walk is in the Dino pack and the two Animal packs; Minion has idle, attack, dead). Play the one you want by name â€” no subclipping by frame range. In three.js: <code>mixer.clipAction(gltf.animations.find(a =&gt; a.name === 'idle')).play()</code>.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Why does every copy of my model animate at the same time?</h4>
+      <p>You cloned with <code>Object3D.clone()</code>, which copies the mesh but keeps pointing at the original skeleton. Use <code>SkeletonUtils.clone(gltf.scene)</code> from <code>three/addons/utils/SkeletonUtils.js</code> instead. This is the single most common failure people report with these files.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Do these work in Unity, Godot and Unreal, or only in the browser?</h4>
+      <p>All of them. The files are plain binary glTF 2.0 with no Draco and no Meshopt compression, so no decoder plugin is needed. Godot 4, Unreal 5 and Blender import <code>.glb</code> natively; Unity needs a glTF importer such as glTFast or UnityGLTF.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is there more free stuff beyond these 79 models?</h4>
+      <p>Yes â€” the <a href="https://gobkit.com/community">community library</a> is user-uploaded creatures, also CC0 1.0 and also free to download, and it keeps growing because anyone can upload. One important difference: community models ship <b>separate named clips</b> (<code>idle</code> / <code>move</code> / <code>attack</code>) that you play by name, not the single baked timeline these packs use. Do not carry one rule across to the other.</p>
+    </div>
+    <div class="faq-item">
+      <h4>What if none of the free models is the creature I need?</h4>
+      <p>Generate one. <code>GET <a href="https://gobkit.com/api/prompt">/api/prompt</a></code> with no key at all returns the full vocabulary the generator understands, and <code>POST</code>ing a plain-language prompt to it returns a ready-to-send batch plan without charging anything. Actually generating models needs a <a href="https://gobkit.com/pricing">plan</a>.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can I hotlink these files instead of bundling them?</h4>
+      <p>It works â€” CORS is open and there is no rate limit â€” but for anything you ship, download the pack zip and bundle the files into your project. CC0 explicitly permits it, and your build then has no runtime dependency on gobkit.com.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-line" id="subscribe">
+  <div class="wrap" style="max-width:760px">
+    <div class="sub-box">
+      <div class="eyebrow" style="text-align:left;margin-bottom:10px">// new drops</div>
+      <h2 class="sub-h">Know when new assets land</h2>
+      <p class="sub-p">New CC0 packs and open-source harness releases. Nothing else â€” no weekly filler.</p>
+      <div class="sub-form">
+        <div style="width: 100%; max-width: 100%; margin: 0px auto;"><div style=""><iframe src="cid:frame-5EAFE21290C46673C67DA6E9B954CA18@mhtml.blink" frameborder="0" scrolling="no" style="width: 100%; height: 72px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; display: block; border-radius: 0px; box-shadow: rgba(0, 0, 0, 0) 0px 0px;" data-bhv-sized="true"></iframe></div></div>
+      </div>
+      <p class="sub-note">Double opt-in â€” one confirmation email, then nothing until there's something new.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-corp">
+        <div class="brand"><span class="mark"><img src="https://gobkit.com/logo.png" alt="Gobkit"></span><span>GOBKIT</span></div>
+        <div class="cn">ALSOMIND TECH CO., LTD.</div>
+        <div class="ln"><a href="mailto:hello@alsomindtech.com">hello@alsomindtech.com</a></div>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col"><b>Product</b><a href="https://gobkit.com/#glb">Features</a><a href="https://gobkit.com/pricing">Pricing</a><a href="https://gobkit.com/freebies">Free</a><a href="https://gobkit.com/harness">Harness</a><a href="https://gobkit.com/community">Showcase</a><a href="https://gobkit.com/login">Launch App</a></div>
+        <div class="foot-col"><b>Legal</b><a href="https://gobkit.com/terms">Terms of Service</a><a href="https://gobkit.com/privacy">Privacy Policy</a><a href="https://gobkit.com/refund">Refund Policy</a></div>
+        <div class="foot-col"><b>Company</b><a href="https://gobkit.com/about">About</a><a href="mailto:hello@alsomindtech.com">Contact</a><a href="https://gobkit.com/devlog">DevLog</a></div>
+      </div>
+    </div>
+    <div class="legal-row">
+      <span>Â© 2026 <b>Gobkit</b> Â· Alsomind Tech Co., Ltd.</span>
+      <span class="mor"><a href="https://gobkit.com/terms">Terms</a> Â· <a href="https://gobkit.com/privacy">Privacy</a> Â· <a href="https://gobkit.com/refund">Refund</a> Â· Payments &amp; tax by Paddle (Merchant of Record)</span>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<!-- beehiiv attributionï¼šæŠŠ UTM åƒæ•¸å¸¶é€²è¨‚é–±ä¾†æºï¼Œéœ€æ”¾åœ¨ </body> ä¹‹å‰ -->
+
+<!-- Cloudflare Pages Analytics --><!-- Cloudflare Pages Analytics -->
+
+</body></html>
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://gobkit.com/logo.png
+
+‰PNG
+
+   IHDR         \r¨f  
+1iCCPICC Profile  xœ–wTSÙ‡Ï½7½P’Š”ĞkhRH½H‘.*1	JÀ "6DTpDQ‘¦2(à€£C‘±"Š…Q±ëDÔqp–Id­ß¼yïÍ›ß÷~kŸ½Ïİgï}Öº üƒÂLX	€¡XáçÅˆ‹g`ğ l àp³³BøF™|ØŒl™ø½º ùû*Ó?ŒÁ ÿŸ”¹Y"1 P˜ŒçòøÙ\É8=Wœ%·OÉ˜¶4MÎ0JÎ"Y‚2V“sò,[|ö™e9ó2„<ËsÎâeğäÜ'ã9¾Œ‘`çø¹2¾&cƒtI†@Æoä±|N6 (’Ü.æsSdl-c’(2‚-ãy àHÉ_ğÒ/XÌÏËÅÎÌZ.$§ˆ&\S†“‹áÏÏMç‹ÅÌ07#â1Ø™Yár fÏüYym²";Ø8980m-m¾(Ô]ü›’÷v–^„îDøÃöW~™ °¦eµÙú‡mi ]ëP»ı‡Í`/ Š²¾u}qº|^RÄâ,g+«ÜÜ\KŸk)/èïúŸC_|ÏR¾İïåaxó“8’t1C^7nfz¦DÄÈÎâpùæŸ‡øşuü$¾ˆ/”EDË¦L L–µ[Èˆ™B†@øŸšøÃş¤Ù¹–‰ÚøĞ–X¥!@~ (* 	{d+Ğï}ÆGùÍ‹Ñ™˜ûÏ‚ş}W¸LşÈ$cGD2¸QÎìšüZ4  E@ê@èÀ¶À¸ àA(ˆq`1à‚D €µ ”‚­`'¨u 4ƒ6ptcà48.Ë`ÜR0€)ğ
+Ì@„…ÈR‡t CÈ²…XäCP”%CBH@ë R¨ª†ê¡fè[è(tº C· Qhúz#0	¦ÁZ°l³`O8„ÁÉğ28.‚·À•p|î„OÃ—àX
+?§€:¢‹0ÂFB‘x$	!«¤i@Ú¤¹ŠH‘§È[EE1PL”Ê…â¢–¡V¡6£ªQP¨>ÔUÔ(j
+õMFk¢ÍÑÎè t,:‹.FW ›Ğè³èô8úƒ¡cŒ1L&³³³Ó9…ÆŒa¦±X¬:ÖëŠÅr°bl1¶
+{{{;}ƒ#âtp¶8_\<Nˆ+ÄUàZp'pWp¸¼ŞïŒÅóğËñeøF|~?Ÿ!(Œ	®„HB*a-¡’ĞF8K¸KxA$õˆNÄp¢€¸†XI<D<O%¾%QHf$6)$!m!í'"İ"½ “ÉFdr<YLŞBn&Ÿ!ß'¿Q *X*(ğV+Ô(t*\Qx¦ˆW4TôT\¬˜¯X¡xDqHñ©^ÉH‰­ÄQZ¥T£tTé†Ò´2UÙF9T9Cy³r‹òåG,ÅˆâCáQŠ(û(g(cT„ªOeS¹ÔuÔFêYê8C3¦ĞRi¥´ohƒ´)ŠŠJ´JJÊq)¡Ñèéô2úaúuú;U-UOU¾ê&Õ6Õ+ª¯Õæ¨y¨ñÕJÔÚÕFÔŞ©3Ô}ÔÓÔ·©w©ßÓ@i˜i„käjìÑ8«ñtmËîœ’9‡çÜÖ„5Í4#4WhîÓĞœÖÒÖòÓÊÒªÒ:£õT›®í¡ª½Cû„ö¤UÇMG ³Cç¤Îc†
+Ã“‘Î¨dô1¦t5uıu%ºõºƒº3zÆzQz…zíz÷ô	ú,ı$ıú½úS:!­·ñ†,ÃÃ]†ı†¯ŒbŒ6u=2V30Î7n5¾kB6q7YfÒ`rÍcÊ2M3İmzÙ6³7K1«12‡ÍÌæ»Í‡-ĞNB‹‹LÓ“™ÃleZÒ-ƒ--»,ŸYXÅ[m³ê·úhmonİh}Ç†bhShÓcó«­™-×¶ÆöÚ\ò\ß¹«çvÏ}ngnÇ·ÛcwÓjb¿Á¾×şƒƒ£ƒÈ¡ÍaÒÑÀ1Ñ±Öñ‹Æ
+cmfwB;y9­v:æôÖÙÁYì|Øù¦KšK‹Ë£yÆóøóç¹ê¹r\ë]¥n·D·½nRw]w{ƒû}G“Ç„§©gªçAÏg^Ö^"¯¯×lgöJö)oÄÛÏ»Ä{Ğ‡âåSísßWÏ7Ù·ÕwÊÏŞo…ß)´ÿ6ÿZÜ€æ€©@ÇÀ•}A¤ AÕA‚Í‚EÁ=!pH`Èö»óççw…‚Ğ€Ğí¡÷ÂŒÃ–…}	¯	aQÑ¿€º`É‚–¯"½"Ë"ïD™DI¢z££¢›£_ÇxÇ”ÇHc­bWÆ^ŠÓˆÄuÇcã£ã›â§ú,Ü¹p<Á>¡8áú"ãEy‹.,ÖXœ¾øøÅ%œ%GÑ‰1‰-‰ï9¡œÎôÒ€¥µK§¸lî.îoo’ïÊ/çO$¹&•'=JvMŞ<™âR‘òTÀT§ú§Ö¥¾NMÛŸö)=&½=—‘˜qTH¦	û2µ3ó2‡³Ì³Š³¤Ëœ—í\6%
+5eCÙ‹²»Å4ÙÏÔ€ÄD²^2šã–S“ó&7:÷Hr0o`¹ÙòMË'ò}ó¿^ZÁ]Ñ[ [°¶`t¥çÊúUĞª¥«zWë¯.Z=¾ÆoÍµ„µik(´.,/|¹.f]O‘VÑš¢±õ~ë[‹ŠEÅ76¸l¨ÛˆÚ(Ø8¸iî¦ªMKx%K­K+Jßoæn¾ø•ÍW•_}Ú’´e°Ì¡lÏVÌVáÖëÛÜ·(W.Ï/Û²½scGÉ—;—ì¼PaWQ·‹°K²KZ\Ù]ePµµê}uJõHWM{­fí¦Ú×»y»¯ìñØÓV§UWZ÷n¯`ïÍz¿úÎ£†Š}˜}9û6F7öÍúº¹I£©´éÃ~á~éˆ}ÍÍÍ-š-e­p«¤uò`ÂÁËßxÓİÆl«o§·—‡$‡›øíõÃA‡{°´}gø]mµ£¤ê\Ş9Õ•Ò%íë>x´·Ç¥§ã{Ëï÷Ó=Vs\åxÙ	Â‰¢ŸNæŸœ>•uêééäÓc½Kzïœ‰=s­/¼oğlĞÙóç|Ïé÷ì?yŞõü±Î^d]ìºäp©sÀ~ ãû:;‡‡º/;]î7|âŠû•ÓW½¯»píÒÈü‘áëQ×oŞH¸!½É»ùèVú­ç·snÏÜYs}·äÒ½Šûš÷~4ı±]ê =>ê=:ğ`Áƒ;cÜ±'?eÿô~¼è!ùaÅ„ÎDó#ÛGÇ&}'/?^øxüIÖ“™§Å?+ÿ\ûÌäÙw¿xü20;5ş\ôüÓ¯›_¨¿ØÿÒîeïtØôıW¯f^—¼Qsà-ëmÿ»˜w3¹ï±ï+?˜~èùôñî§ŒOŸ~÷„óû¤Ì\9  ŠIDATxœíİy¸$UyÇñïËˆlâ°Ed“A@âÀèƒ ²!QŠ".!.ÑÀ0Q#õ‘DTTTmupŒì;ÌÀ€3³1¿üqê†æÒİ·º»ªOwßßçyæ™™{«O½]÷ÖÛU§Î9/˜™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™™Õ+r`yH
+`àùÀZÀT`!ğ°$"Îõ‰À$!ipğF`Ò	¿Fñgu``)ğdñ÷
+`9p7ğ;à*àæˆøSŸC·9Œ8I;‡ öĞÔÓÀ½Àlà·ÀµÀmÀ‚ˆXÒkœ–‡À’4Ø8
+ø`ZM»zx ¸¸ ¸¸'"VÔ´?«˜À‘´!p éf†n']%\ÌîŠˆ¹b±œ F€¤í÷ gg¼¹ÀÍÀ¥ıÀC¡¬Qà0´$­FêĞ;Ø‡Ô™7 ·×“®®nw?BN CFÒtà¤Ëü3‡S…eÀ]ÀÀÕÀuÀ-1/kT“„À´ğnà¯€å¦v“:¯®nîõUBõœ ˜¤©ÀëI½ù	</oDÙ,&]%\\Î3·‹²F5œ ¤õw.ó_9œA´¸Ô±xlD<’9¡å0@$müpğâÌá‹«€ı"âáÜ#'€Ì$Mö ]æ¿•46ß:s9ğöˆ˜Ÿ;aã‰¤uı€#€×ff4\¼Óıqè3I[ ‡‡/ÍÎ¨9øëˆXš;aáĞÅÔÛİIƒvöÖÎÑH;8*"VædLÍÀ(“´6é„?’” œpë÷^ÒšËÈ0ğ/dŠËüCw[dg²ú|DŸ;ˆAçP!I»‘>í÷'-ºay'æb9T@ÒvÀÉÀÀ”¬ÁX£•Àû#â›¹TN t.é^ßÏrà=qFî@‘@$mM›>,Óq'£%À!ñãÜšUr0Ç'ÿ [ø®¤½s2h|ĞƒbÒÎï¹c±RŞWädPø
+ 7ã“˜¼ 8KÒ+s2(|Ğ%I«“f¢í;ëØİÀ>qKî@ró@÷^¼"wÖ•— ?‘´Yî@rsè‚¤U€¿ÃWPÃìåÀ÷‹+¹IË	 ;¯#-ÑeÃm&ğÂÜAääĞ#€Õra=[Ø6w99tHÒ¤õømøğ†ÜAääĞ¹#é­È¦–×}:“’;±: i#R‹rÇb•yØ."îÎH“6óui|òš5]s‘‹@IÅ²^ïÌ‡ÕbÒöé8”7xUî ¬¯•4-w98”·°nî ¬›[å"'€ò¶Ä½ÿ£jUÒ¢­}%i=I[ö{¿œ ÊÛ	?5e} éÍÀÀ¯‹iåYô5HÚZÒÇ%mŞÏıVÄE:GÛ«‹eÜk%iIÿ	œlCª|üTİûm¥ßW ‡' ¿•ôUI/ïóş»"iUÒ¸q]3¨qj·¤U$½ø-i0ÙØ¹wvD,®k¿éw8—”í¦®–ôI;÷9N½—ñuAZÕ¹r’^\ |ø³†o-Î®cŸeõ5DÄ5À)_Z›T{–¤ó$í3 c¶#±Ñöúb¼G%Š[Şo —û4Ùd6pcUûëFNÀ/ãWbYTûç¤«‚J¤iš~ş?9Ì¤¢‘’ ~ü-ĞêCí‡ñtûëVß@D<|P‹Mv NnôeI›ô-¸Öœ &‡õ€nG%m)éàLÚ?6^Lº%Î*ËcÀˆø)é µó"à“ÀlIŸ“ô²ú#{®¢gx›û¶,º,é…’f‡0ñ#ãYq{7ûªRÎq ÇóJl·ğÀU’şMÒÎ}¾¹°q÷gyí.©£òn’.ş…ò+ı ÓÀê-Ó/?ßÁK^ |ˆ4xâ|Iï*¦çÖí•¸Şßd²%ŸøHÚXÒéÀéÀöìã1RWv¹Gş'é„îÄ4àÍÀ÷_Hz¯¤çWÙ3^ScÛ6xVvk·¤é’¾@Zşğ.öqQD<ÔMpUËš "bğ1Rí¶nì œ\,éI•–è*.w¬²M
+-û$m\|Ø´Ëöâòò_ŒøZÍì|¸RÒÑ’ªºgß˜Ô`“Ë®ã?L$=OÒÇIözùPx€Ô_0²'€Â—€Û*hg&p2p¤3ŠX½Ø–4XÉ&—Íhxò#éµ¤ÿ ×‰;?‹ˆÇ{l£2‘ "bp,­ÇtjéQÌ¯$](éM]ğÚ¥¢xl¸Lv“´¤_SÍX1ñãï¾¨é­’Î¨¡é¥ÀEÀ?WEÄò’ñœG¡h“ÏM¤ó£Êº·3#"Ûì¿ñâ
+ Á'GÛ|_¤U\;>9TÉçbÒ“ƒ½'K iMÒ ›œ¶£ú¢!?¤“,DÄÀÚmRü}3pg»˜JZøáç¤Ûƒı%=¯Å¶/%F4«Â
+à‡¹ƒo @áÀ•m¾¿&iı¶û¯Sn4áxca~\&é &E"g’†ÙD(±Íàw5ÇÑ±K ±”46`i›Í¦{&nüO»Ü‰ô\öJIGJZ§øú¤]*ÚJ{ŠÔ¯t]‰mÏˆ5ÇÓ±êl$é«¤EC&r;°éyıWè}u×Û€ïï%Õ‘7kfğa`àÚ_Bêü?>»AN / ®!-Ù<‘;€ƒI½¬ÇÄxX=¾œJš>|÷ıxcDTõ˜»2w0&"#]Ş—±9ğKàíqéöàÂºb³Ik1pPDœDZÎëë”ë(>sO~à ç:êÊXø–¤OGÄìˆØx7pW]ñÙ¤²x_Dü²øÿÀş%^÷i=À4Ğ	 ğ	ÒôÉ2¦_ôMI/ˆˆï’
+?BûNE³‰ßƒ´øğO%_wqDÜ__X½øwPş`Cê×8
+¸@Ò†ñpDMzìwi1ÚÈû÷ˆøbÃÿ?OùIb3ó¯™ílT¬|)ç¸84"î*ÚY•Ô»ÿRï­ÙDş—Ôƒ¿@ÒAÀSîÃs.°mÑŸ5ş
+ 56`Y‡/İ¸PÒŠv–GÄ7H·ß"Î2kgaÃÉ?´ªuÙóæçƒ|òÃ$ €ˆ˜E%Ø©—‘nŞ×ĞÖ}q°7iU³V¦4Ì$İŸ4U¸¬šù×ÌĞ$€Âè®WuàäÆ$ ¯>,ê=<A«ğÌ­r'“ƒî óåîún¨@DÌ'ÍìÆj¤$ğ¬Ñ…±¤x®»'ü¸Æ²i<G:™znD<Yu0UŠNÀFÅåØHÃ»±’4Šëø¢HIcÛ« )öD á¶’4Xg9éğrRÒrRßÏÓÅŸåÅß/$Õíÿs¿‘´öäZ¤Á%öı4ğç1ğ·—C—  Š"!× ëöĞÌùÀ!±°Iû×‘&	ÙğyŠT÷6ÒŒÑI3Fß[Zü½„”Æşüéêò qíİÛKÚ¸–rKÄÏv)»ğLNCù)·Iú©C·Ş
+ü‡¤÷4™¥uN Ãè{¤™¡sHcö—FÄÊ’¯}TÒiÀ¾@ã‚ c· ;P¾>ÄÙÃpòÃõŒs*)#÷âPš÷)\Òc»İPìg‡GÄ/"â¡ˆxªƒ“Ì2{’]%—]r)ğã÷›ÍP^@ê¼“ô1ÒZ«öĞÔñ’îˆï7|í:ÒîuZ¼¦×“®,’~Ñ.ş^T|ml¨r™Û2¯iöc¥õ†ĞÀÑTÚİ…ÔYÜ(Š¾¡™%Û¸†ÔW`ı ékêİ|IÛ6´’.¯ İFGÔôş÷‘4·âX‡É2I{Up§Jº¨Iû´©¤GJÆó*~®ı2Ì· c>ÜÓcëÇı§˜ºyYm×é(ÆR"â¤M“õSç¤†z½ØŠæK¯,¾W¦èçBà¼
+bé›¡O 1tÜ«ıT.\RA›ÚÕŠïIDÌö"-<1Èz½DïJ:+0ÛÎ@³“+IbËÜš]½~õÕĞ'€Âè=ó®Jêë¹˜ßc›^Ra[ÏQL9İ—T4uP=–«ÂãÀßV¸Ìö›Z|}
+å‹‚ôÌ¿fF"—ìŸ Üê¬íìV´9Ÿ”ªò6Iµ] DÄ"àoHVÑC¤µzı9|2"nª ŠŸËî-¾½6å: ç‘V¥*#‘  "â¤Z{õyIÿ¾¤‚öÆl|´ÂöšŠˆ•ñ)à}t_u¹.k—ÿÚc;g‘JËWå´®ù·ğâm\XÜZ.’Öt}oÊ’¤S‹öş\ÒÊ
+Úó„Ò(Æ~·JšWaü½Z(é@IkIº¥Ë6î’´QÅÇé'¼··T“uIÒJ†z±DÒ.J%¡èõ7cœïõùxì¤îO¶:ü{×]¼v¹¤7W||6–ôXïi±$/03($}½Ç¨$]Z´õã
+Új´LÒkú|<6•tYÅï£[wJš.iI¿ìğµ½ınuléñıÌ‘t€º«>mu´¡¤{{üÁJé—ãÈ
+ÚïBMPœ´†c²¤Ôğ^ºqxÓÎ’*ùš«Ôºc/Çåœ.ßÃ=’–ÔìÑ¡å&éĞ.°î’ô¥[‚ªí›á˜L•tBï¥Sç7ÄTf$çã’^QÃñØPih'“ô%ÕüDÇz¤t‰yA‡?Üf¾+éæ
+Úo¶[´_Çæƒ’–ÖğÊzBÒÖE,Kzp‚íß_Óqøëb^"étI[Ö‹Õ@Ò6Å/[/«úÀ1Ge<6ï´ ¦÷UÆgbùû6Û­šn—$["Îå’~*©Ó©mHútï¿«µ¹[©b®c³»ªé+éÆÅ’¦q¬.éÚ&ÛÜ)©Ì
+<İ¼÷­UîÃáŒ:ö?(Ff PÿÊ Öe/¼øP®GÄå¤•nïÌ°û-)¦[GÄàS<{®À
+àÔˆ¨jèğÿ“´)ğ5Ò(¿‰Ü^õşÉÈ'€ˆXLûksåßIzI®GÄØ:ı6Ø±!_g7|àhI§Jªlu&¥Î×‹H•¢Êèuı­’¶ô~I¿(yù×/§e:3”z´dzß§‹çeJ=şã-“ô+I‡Ij5dw¢÷º‰R'^§#;k¾mHÚLéÿÏ”·3LJ=ò}JªÔ9z‚¤‡ò¾m= i³q±?Ákî•tŠ¤×k‚şIÓ$½\éyı=]Æx|»};^$½x;i©ñ=2…q©öüõuí@Ò.Àßï ùÜ÷ˆˆÓÇş#iÒZeæLÜÌ®.^³€´¤×`{Òßİ(·˜G+'FÄ1=¼Ş†…¤U%½[ÒIJƒ€úízI{VüÖôNIç)ï³ÿVNlóA¶±BiÉ®G”&U9ë#Í«8¥*‡H:³Â_¦2îS^$­]ÄMŸãïÔ÷œ_İÍ¨ÃRU<ùhĞø`J÷¨ Õì—¹ÀwÓ"¢£ÇP’f“ng¶ª<²ê=	ìw4~QÒÎ¤µ²Œ–,ÌŞs3ÆP«‘X¹T·ŒUYÇgJÚOÒº­6Tš[?]ibÍ©¤G\Ç2'?Àš4Y+"®#%ÁœÎå“|PŠ¤ŸûdÚıRÒ@¦K€_‘ª#¯lMz–½0”4†µ>ÀñÖñ_T~;‹òyª´Ø½Xpud9” édàèÜq –ùZ—r£Ø†Å`»ñ£ş$M#­üûÊ1İ ìQ¬³8²|PÎZ¹(l lÊhü ë‘×=KD,%ß*Ç· ‹3í»oœ ÊªbCªÕ²Ü?&]÷Û•]Ô:N å\@ªùfõÙºÙ#ânÒm@?Í'OØ¾s(¡(õüÕÜqŒ¸é’Zy½¤ŸFş±ÏûÌÂ	 ¼sßçb„­Oë¾x¦zr?\V$ı‘çPR1gıäÜqŒ°µV“{æ 7÷)¤_“‚@gÎnÍÄˆZ4–¡™‡IœúáAœ ¬™ˆx’TÛÎêÑtù¯¢öãlj*±>Î-À}}ØÏ@pèÜÀP•€"›¶ùŞTST´Å¤é¿ıìoÈÊ	 Cñ8ğ¹ãQíŠpÎşTã¾¯ öŠˆ¡«ğÛ'€î|›TêÚªÕnà…Ô3 è.à#¤“Ví4'€.DÄ|à[¹ãèÁ}¤_üA³Z×Ø[LµW ‹€]#âäˆxªÂ¶‡†@÷¾M!ªUøğZàÆÌqŒ7˜Öâ{‹I“¡ªp.i¦ß1ñpEm%'€.EÄ=À¥¹ãèÒÀ£À»¬e¯×£ÅÄ«âI@¯'ë-À±_Dü®Ç¶F‚@o#­Z£Üth+Ò¤7Ç³räÔn0¤iÃİXü3°gDœ=ÑÆ“‰@"â&Ò¢{Æâ}u+GKZ-"~|)w0…i´ŸêÜi€HEOŞÇúê>–™¤u$í+é¥jİaEÜS%ı(w0J«ûÎls|ß×A[÷)y^ß~ÌÆ(­*ü^¥ÕmU~ªTc¶Òª;(­+xSæx–¨(Şâ˜V¢Ç•ğÎıûi›µ!i+IÇHºZéSnP<­T+o,Î%=–1'%µ,"é€	^¾Òâ¨^êÎ¤)’^%é+’şXë©TŞï%½¨!Æƒ•C’´y›ã·‹×]/é’Fm©4U’Ö”´·RÁÊúrzµöÙq±ıS¦8¨}ØwÜö·*UrZ·ö˜Y]”î¿‘ôS5¯[·ßHšÒÏª’ÎÍÇ£’¶hsœö+¶[ éDIí&™¥ªÅ”t¹¤å}:ñIÚi\HúCŸö?fÚ'€í•Ê„¿«şŸ„YF’B©¿à‹J÷éu{ÎÜ¥µ}Ø÷˜GÔ>„¤A©jlÖ’V—´¤s$Í­éä{\Ò6Mö}¨ª­¶ÛÎ\µI f“¤%(él¥^ó*ĞbŸÿRñ~ZyHN fåHÚVÒg%]©4ˆ¦W÷HZ¿É~V“tAíOäA9˜uFi|Á’>£ôL¼—çø‡·ØÇI·õz†Oà~I/í÷ñ3Jğv•t’ÒsòNÍ‘ÔtJ®¤7HZZÙéş\÷«Í8 3ë€¤çKúKIßQº¿.ë°6mRÃ‰?æAµ
+lf]Rê<<LÒyš¸óğrI«µhg}I·×” ’´U¿Ù¤"isI–4KÒ²&'âr5y$ØğúıUÏ£Á%mÙÏca6i)¬y¥Ò`£Æ©À¨a‚P‹×YC¸Oî4ë?IkHz“¤HzE‰í7Sº[¥[%µ[ÜÌ…Òœ…*]-iÜïk2ñš€Ö‹o’*êTå1`I…íÙœ ¬k±ø(PUQ…¤òÜÖ'N Ö“ˆ¸8µ¢æˆˆAY¢|Rp°*|¸­‚vê,şiM8XÏŠŠÉÇĞ{”ºËÛ8N V‰ˆ8øŸ›é¶òuÉ	Àªtİğ\Jïµÿ¬CN V™ˆ¸øÇ._¾x¨ºh¬' «ÚiÀ%]¼î	ª+ÿm%9X¥"b9ğ1Ò'z'æóªÈÚq°ÊEÄlàä_64ÈúÈ	Àêòàl?·¸z°>r°ZDÄŸHcV–|ÉüÃ±œ ¬6ñ3àû%7´ÎX¬9' «Û§¹%¶{¼æ8¬	' «UDÜüC‰M= ' ë‡ÿ.š`›EıÄÌ2P*\²¨ÅJ@K%íš;ÆÉÈW Ö18©Å·çãy f£M©PÉM® Î‘4-w|fV3I{IZÑpò¯tHî¸Ì¬O$}»!Ì“´mî˜Ì¬O”*ßY$€Ë¼x>Ss`“OD<(éÀáÀİÀ“y#2³¾“4EÒš¹ã0333333333333333333333333333333333333333333333333333333333333333333333333³Iìÿ ğ˜²“Å÷\    IEND®B`‚
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://gobkit.com/theme.css?v=20260813b
+
+@charset "utf-8";
+
+:root { --bg: #090a0c; --panel: #0d0f13; --panel-2: #0b0c0f; --text: #dfe3e8; --muted: #9aa3b0; --muted-2: #8b93a0; --faint: #5f6874; --acc: #38c6ea; --line: rgba(255,255,255,.08); --line-2: rgba(255,255,255,.1); --line-3: rgba(255,255,255,.14); --mono: 'JetBrains Mono',ui-monospace,monospace; --sans: 'IBM Plex Sans',system-ui,sans-serif; }
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0px; padding: 0px; }
+
+html { scroll-behavior: smooth; }
+
+body { background: var(--bg); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+
+::selection { background: color-mix(in srgb,var(--acc) 30%,transparent); }
+
+a { color: var(--acc); }
+
+img { max-width: 100%; display: block; }
+
+.wrap { max-width: 1180px; margin: 0px auto; padding: 0px 32px; width: 100%; }
+
+.nav { position: sticky; top: 0px; z-index: 20; background: color-mix(in srgb,var(--bg) 82%,transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+
+.nav-in { max-width: 1180px; margin: 0px auto; padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+
+.brand .mark { width: 32px; height: 32px; flex: 0 0 32px; display: grid; place-items: center; border: 1px solid color-mix(in srgb,var(--acc) 55%,transparent); color: var(--acc); border-radius: 6px; font-size: 16px; }
+
+.brand > span { font-family: var(--mono); font-weight: 700; letter-spacing: 0.05em; font-size: 15px; line-height: 1; }
+
+.brand small { display: block; font-weight: 400; font-size: 9px; color: var(--faint); letter-spacing: 0.16em; margin-top: 3px; }
+
+.nav-links { display: flex; align-items: center; gap: 28px; font-family: var(--mono); font-size: 13px; color: var(--muted-2); }
+
+.nav-links a { text-decoration: none; color: inherit; white-space: nowrap; transition: color 0.15s; }
+
+.nav-links a:not(.btn):hover { color: var(--text); }
+
+.nav-links .btn-launch { color: var(--acc); border: 1px solid color-mix(in srgb,var(--acc) 45%,transparent); padding: 8px 15px; border-radius: 6px; }
+
+.nav-links .btn-launch:hover { background: color-mix(in srgb,var(--acc) 12%,transparent); color: var(--acc); }
+
+.eyebrow { font-family: var(--mono); color: var(--acc); font-size: 13px; letter-spacing: 0.06em; margin-bottom: 14px; }
+
+.h1 { font-family: var(--mono); font-weight: 600; font-size: clamp(32px, 4.6vw, 50px); line-height: 1.15; letter-spacing: -0.015em; margin: 0px 0px 24px; }
+
+.h2 { font-family: var(--mono); font-weight: 600; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.2; letter-spacing: -0.01em; margin: 0px 0px 16px; }
+
+.sub { font-size: 15.5px; line-height: 1.6; color: var(--muted); max-width: 640px; margin: 0px 0px 8px; }
+
+.hero { position: relative; overflow: hidden; padding: 70px 0px 40px; }
+
+.hero-grid { position: absolute; inset: 0px; pointer-events: none; background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px); background-size: 34px 34px; mask-image: radial-gradient(120% 80% at 50% 0%, rgb(0, 0, 0) 40%, transparent 100%); }
+
+.hero-glow { position: absolute; top: -160px; left: 8%; width: 620px; height: 400px; pointer-events: none; background: radial-gradient(closest-side,color-mix(in srgb,var(--acc) 13%,transparent),transparent); filter: blur(20px); }
+
+.hero .wrap { position: relative; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--mono); font-weight: 700; font-size: 14px; padding: 14px 26px; border-radius: 8px; border: 1px solid transparent; text-decoration: none; white-space: nowrap; cursor: pointer; transition: 0.15s; }
+
+.btn-acc { background: var(--acc); color: rgb(8, 9, 11); }
+
+.btn-acc:hover { background: color-mix(in srgb,var(--acc) 88%,#fff); }
+
+.btn-ghost { color: var(--text); border: 1px solid var(--line-3); background: transparent; font-weight: 500; }
+
+.btn-ghost:hover { border-color: color-mix(in srgb,var(--acc) 45%,transparent); color: var(--acc); }
+
+.btn-block { display: flex; width: 100%; }
+
+.section { padding: 56px 0px; }
+
+.section-line { border-top: 1px solid var(--line); }
+
+.section-panel { background: var(--panel-2); }
+
+.doc { max-width: 820px; margin: 0px auto; padding: 56px 0px 72px; }
+
+.doc h1 { font-family: var(--mono); font-weight: 600; font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.01em; margin: 0px 0px 8px; }
+
+.doc .updated { font-family: var(--mono); font-size: 12.5px; color: var(--faint); margin: 0px 0px 36px; letter-spacing: 0.03em; }
+
+.doc h2 { font-family: var(--mono); font-weight: 600; font-size: 19px; margin: 40px 0px 12px; padding-top: 4px; color: var(--text); }
+
+.doc h3 { font-family: var(--mono); font-weight: 500; font-size: 15px; margin: 24px 0px 8px; color: var(--text); }
+
+.doc p { font-size: 15px; line-height: 1.72; color: var(--muted); margin: 0px 0px 16px; }
+
+.doc ul { margin: 0px 0px 18px; padding-left: 22px; display: flex; flex-direction: column; gap: 9px; }
+
+.doc li { font-size: 15px; line-height: 1.65; color: var(--muted); }
+
+.doc strong, .doc b { color: var(--text); font-weight: 600; }
+
+.doc a { color: var(--acc); text-decoration: none; }
+
+.doc a:hover { text-decoration: underline; }
+
+.doc .callout { border: 1px solid color-mix(in srgb,var(--acc) 34%,transparent); background: color-mix(in srgb,var(--acc) 7%,var(--panel)); border-radius: 12px; padding: 16px 20px; margin: 8px 0px 26px; }
+
+.doc .callout p { margin: 0px; color: var(--text); }
+
+.infobox { border: 1px solid var(--line-3); border-radius: 14px; background: var(--panel); padding: 26px 28px; }
+
+.infobox h3 { font-family: var(--mono); font-weight: 600; font-size: 16px; margin: 0px 0px 12px; color: var(--text); }
+
+.infobox p { font-size: 14.5px; line-height: 1.65; color: var(--muted); margin: 0px 0px 12px; }
+
+.infobox p:last-child { margin-bottom: 0px; }
+
+.infobox a { color: var(--acc); text-decoration: none; font-weight: 600; }
+
+.infobox a:hover { text-decoration: underline; }
+
+.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; max-width: 1000px; margin: 0px auto; }
+
+.pcard { border: 1px solid var(--line-2); border-radius: 16px; padding: 30px; background: var(--panel); position: relative; }
+
+.pcard.feat { border: 1px solid color-mix(in srgb,var(--acc) 55%,transparent); background: color-mix(in srgb,var(--acc) 7%,var(--panel)); box-shadow: 0 24px 70px -34px color-mix(in srgb,var(--acc) 60%,transparent); }
+
+.pcard .badge { position: absolute; top: -12px; left: 30px; background: var(--acc); color: rgb(8, 9, 11); font-family: var(--mono); font-size: 10px; font-weight: 700; padding: 4px 11px; border-radius: 999px; letter-spacing: 0.04em; }
+
+.pcard .pname { font-family: var(--mono); font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+
+.pcard.feat .pname { color: var(--acc); }
+
+.pcard .pdesc { font-size: 13px; color: var(--faint); margin-bottom: 16px; }
+
+.pcard .pprice { font-family: var(--mono); font-size: 42px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+
+.pcard .pprice span { font-size: 15px; color: var(--faint); font-weight: 400; }
+
+.pcard .pquota { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
+
+.pcard .pquota b { color: var(--text); }
+
+.pcard .plist { list-style: none; padding: 0px; margin: 0px 0px 26px; font-size: 14px; color: var(--muted); display: flex; flex-direction: column; gap: 12px; }
+
+.pcard .plist li { line-height: 1.35; }
+
+.pcard .plist li.road { display: flex; align-items: center; gap: 8px; }
+
+.pcard .rtag, .pcard .road .rtag { font-family: var(--mono); font-size: 9px; color: var(--acc); border: 1px solid color-mix(in srgb,var(--acc) 45%,transparent); padding: 2px 6px; border-radius: 4px; }
+
+.pfoot { font-size: 13px; color: var(--faint); text-align: center; margin-top: 26px; }
+
+.cmp { overflow-x: auto; border: 1px solid var(--line-2); border-radius: 14px; }
+
+.cmp table { width: 100%; border-collapse: collapse; min-width: 560px; }
+
+.cmp th, .cmp td { padding: 13px 16px; text-align: left; font-size: 14px; border-bottom: 1px solid var(--line); }
+
+.cmp tr:last-child td { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.cmp th { font-family: var(--mono); font-weight: 600; font-size: 12.5px; color: var(--text); background: var(--panel-2); letter-spacing: 0.02em; }
+
+.cmp td { color: var(--muted); }
+
+.cmp td:first-child, .cmp th:first-child { color: var(--text); }
+
+.cmp .feat-col { color: var(--acc); }
+
+.cmp th.feat-col { color: var(--acc); }
+
+.cmp .yes { color: var(--acc); font-weight: 600; }
+
+.cmp .no { color: var(--faint); }
+
+.cmp .road { color: var(--acc); font-family: var(--mono); font-size: 12px; }
+
+.faq-wrap { max-width: 820px; }
+
+.faq-item { border-top: 1px solid var(--line); padding: 22px 0px; }
+
+.faq-item h4 { font-size: 16px; margin: 0px 0px 8px; color: var(--text); font-weight: 600; }
+
+.faq-item p { font-size: 14.5px; line-height: 1.65; color: var(--muted); margin: 0px; }
+
+.faq-item a { color: var(--acc); }
+
+.tagpill { display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; color: var(--acc); border: 1px solid color-mix(in srgb,var(--acc) 40%,transparent); padding: 5px 12px; border-radius: 999px; margin-bottom: 18px; text-transform: uppercase; }
+
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+.card { border: 1px solid var(--line-2); border-radius: 14px; overflow: hidden; background: var(--panel); display: flex; flex-direction: column; }
+
+.card .preview { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0% 0% / 26px 26px, linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0% 0% / 26px 26px, radial-gradient(120% 100% at 50% 30%, rgb(20, 24, 30), rgb(10, 12, 16) 72%) 0% 0% / 100% 100%; display: grid; place-items: center; }
+
+.card .preview img { position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: contain; }
+
+.card .preview .label { font-family: var(--mono); font-size: 13px; color: var(--muted-2); letter-spacing: 0.04em; text-align: center; padding: 0px 14px; z-index: 1; }
+
+.card .preview .label .glyph { display: block; font-size: 30px; color: var(--acc); margin-bottom: 8px; opacity: 0.85; }
+
+.card .body { padding: 20px; display: flex; flex-direction: column; gap: 12px; flex: 1 1 0%; }
+
+.card .cname { font-family: var(--mono); font-size: 16px; margin: 0px; color: var(--text); font-weight: 600; }
+
+.card .tags { font-family: var(--mono); font-size: 11px; color: var(--faint); letter-spacing: 0.03em; margin: 0px; }
+
+.card .signin-note { font-family: var(--mono); font-size: 10.5px; color: var(--faint); text-align: center; margin: -4px 0px 0px; }
+
+.card .cta-ghost { font-family: var(--mono); font-size: 12px; color: var(--muted-2); text-decoration: none; text-align: center; line-height: 1.5; transition: color 0.15s; }
+
+.card .cta-ghost:hover { color: var(--acc); }
+
+footer { border-top: 1px solid var(--line); background: var(--panel-2); }
+
+footer .wrap { padding: 52px 32px 28px; }
+
+.foot-in { display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; margin-bottom: 40px; }
+
+.foot-corp { max-width: 280px; }
+
+.foot-corp .brand { margin-bottom: 14px; }
+
+.foot-corp .brand .mark { width: 28px; height: 28px; flex-basis: 28px; font-size: 14px; }
+
+.foot-corp .cn { font-family: var(--mono); font-size: 12px; color: var(--muted-2); margin-bottom: 6px; }
+
+.foot-corp .ln { font-size: 13px; color: var(--faint); line-height: 1.6; }
+
+.foot-corp .ln a { color: var(--muted-2); text-decoration: none; }
+
+.foot-links { display: flex; gap: 56px; flex-wrap: wrap; font-size: 13.5px; }
+
+.foot-col { display: flex; flex-direction: column; gap: 10px; }
+
+.foot-col b { font-family: var(--mono); font-size: 12px; color: var(--text); margin-bottom: 2px; }
+
+.foot-col a { color: var(--muted-2); text-decoration: none; transition: color 0.15s; }
+
+.foot-col a:hover { color: var(--text); }
+
+.legal-row { border-top: 1px solid rgba(255, 255, 255, 0.07); padding-top: 20px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; color: var(--faint); line-height: 1.7; }
+
+.legal-row b { color: rgb(194, 200, 208); }
+
+.legal-row a { color: var(--faint); text-decoration: none; }
+
+.legal-row a:hover { color: var(--muted-2); }
+
+.legal-row .mor { text-align: right; }
+
+@media (max-width: 860px) {
+  .price-grid { grid-template-columns: 1fr; }
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .nav-links { gap: 16px; font-size: 12px; }
+  .brand small { display: none; }
+}
+
+@media (max-width: 600px) {
+  .nav-links { gap: 14px; font-size: 12px; overflow-x: auto; scrollbar-width: none; justify-content: flex-end; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links .btn-launch { padding: 7px 11px; }
+}
+
+@media (max-width: 560px) {
+  .wrap { padding: 0px 20px; }
+  .nav-in { padding: 14px 20px; }
+  footer .wrap { padding: 44px 20px 24px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .nav-links { gap: 12px; }
+  .legal-row .mor { text-align: left; }
+}
+
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0px 0px 14px; }
+
+.pill { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: 0.02em; color: rgb(154, 163, 176); background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); padding: 3px 9px; border-radius: 999px; line-height: 1.6; }
+
+.codenote { font-family: "JetBrains Mono", monospace; font-size: 13px; line-height: 1.75; color: rgb(95, 104, 116); max-width: 660px; margin: 16px 0px 0px; }
+
+.auth-top { display: flex; align-items: center; gap: 10px; justify-content: center; padding: 24px; }
+
+.auth-top .mark { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid color-mix(in srgb, rgb(56, 198, 234) 55%, transparent 45%); color: rgb(56, 198, 234); border-radius: 6px; }
+
+.auth-top b { font-family: "JetBrains Mono", monospace; letter-spacing: 0.05em; }
+
+.auth-wrap { min-height: calc(-150px + 100vh); display: flex; align-items: center; justify-content: center; padding: 24px 20px 60px; position: relative; }
+
+.auth-card { width: 100%; max-width: 420px; background: rgb(13, 15, 19); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 18px; padding: 36px 32px; position: relative; z-index: 2; box-shadow: rgba(0, 0, 0, 0.7) 0px 40px 90px -40px; }
+
+.auth-card h1 { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; margin: 0px 0px 8px; }
+
+.auth-card .sub { color: rgb(139, 147, 160); font-size: 14px; margin: 0px 0px 26px; line-height: 1.6; }
+
+.gbtn { display: flex; align-items: center; justify-content: center; gap: 11px; width: 100%; padding: 13px 16px; border-radius: 10px; background: rgb(255, 255, 255); color: rgb(26, 26, 26); font-family: "JetBrains Mono", monospace; font-weight: 600; font-size: 14px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; text-decoration: none; }
+
+.gbtn:hover { filter: brightness(0.96); }
+
+.gbtn svg { width: 18px; height: 18px; }
+
+.auth-note { font-size: 12px; color: rgb(95, 104, 116); margin: 12px 2px 0px; line-height: 1.6; }
+
+.optin { display: flex; gap: 11px; align-items: flex-start; margin-top: 24px; font-size: 12.5px; color: rgb(139, 147, 160); background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 13px 14px; line-height: 1.55; }
+
+.optin input { margin-top: 2px; accent-color: rgb(56, 198, 234); }
+
+.optin b { color: rgb(195, 201, 210); font-weight: 600; display: block; margin-bottom: 2px; }
+
+.auth-legal { font-size: 12px; color: rgb(95, 104, 116); margin-top: 22px; line-height: 1.6; text-align: center; }
+
+.auth-legal a { color: rgb(139, 147, 160); }
+
+.auth-alt { text-align: center; font-size: 13px; color: rgb(139, 147, 160); margin-top: 22px; }
+
+.auth-alt a { color: rgb(56, 198, 234); }
+
+.acct { max-width: 720px; margin: 0px auto; padding: 52px 24px 72px; }
+
+.acct h1 { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 30px; margin: 0px 0px 4px; }
+
+.acct .lede { color: rgb(139, 147, 160); font-size: 14px; margin: 0px 0px 28px; }
+
+.acct-sec { border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 14px; padding: 22px 24px; margin-bottom: 16px; background: rgb(11, 12, 15); }
+
+.acct-sec h2 { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: 0.08em; color: rgb(56, 198, 234); margin: 0px 0px 16px; font-weight: 600; }
+
+.acct-row { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 10px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); font-size: 14px; }
+
+.acct-row:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.acct-row .k { color: rgb(139, 147, 160); }
+
+.acct-row .v { color: rgb(223, 227, 232); font-family: "JetBrains Mono", monospace; }
+
+.plan-badge { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 11px; padding: 3px 10px; border-radius: 999px; background: rgba(56, 198, 234, 0.12); border: 1px solid rgba(56, 198, 234, 0.4); color: rgb(56, 198, 234); }
+
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+
+.stat { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 16px 10px; text-align: center; }
+
+.stat .n { font-family: "JetBrains Mono", monospace; font-size: 26px; font-weight: 700; color: rgb(223, 227, 232); }
+
+.stat .l { font-size: 11px; color: rgb(95, 104, 116); margin-top: 3px; }
+
+.acct-note { font-size: 12.5px; color: rgb(95, 104, 116); margin-top: 14px; line-height: 1.6; }
+
+.toggle-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+
+.switch { position: relative; width: 42px; height: 24px; flex: 0 0 auto; }
+
+.switch input { opacity: 0; width: 0px; height: 0px; }
+
+.slider { position: absolute; inset: 0px; background: rgba(255, 255, 255, 0.12); border-radius: 999px; cursor: pointer; transition: 0.2s; }
+
+.slider::before { content: ""; position: absolute; height: 18px; width: 18px; left: 3px; top: 3px; background: rgb(255, 255, 255); border-radius: 50%; transition: 0.2s; }
+
+.switch input:checked + .slider { background: rgb(56, 198, 234); }
+
+.switch input:checked + .slider::before { transform: translateX(18px); }
+
+.acct-sec.danger { border-color: rgba(255, 90, 90, 0.3); }
+
+.acct-sec.danger h2 { color: rgb(255, 107, 107); }
+
+.btn-danger { background: transparent; border: 1px solid rgba(255, 90, 90, 0.5); color: rgb(255, 138, 138); font-family: "JetBrains Mono", monospace; font-size: 13px; padding: 10px 18px; border-radius: 9px; cursor: pointer; }
+
+.btn-out { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); color: rgb(223, 227, 232); font-family: "JetBrains Mono", monospace; font-size: 13px; padding: 10px 18px; border-radius: 9px; cursor: pointer; text-decoration: none; display: inline-block; }
+
+.key-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); font-size: 13px; }
+
+.key-row:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.key-meta { font-family: "JetBrains Mono", monospace; color: rgb(139, 147, 160); font-size: 12px; }
+
+.key-meta b { color: rgb(223, 227, 232); font-weight: 600; }
+
+.key-name-in { flex: 1 1 0%; background: rgb(7, 9, 12); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 8px; padding: 9px 12px; color: rgb(223, 227, 232); font-family: "JetBrains Mono", monospace; font-size: 13px; }
+
+.key-name-in::placeholder { color: rgb(95, 104, 116); }
+
+.key-new { margin-top: 14px; background: rgba(56, 198, 234, 0.07); border: 1px solid rgba(56, 198, 234, 0.35); border-radius: 10px; padding: 14px 16px; }
+
+.key-new .val { font-family: "JetBrains Mono", monospace; font-size: 12.5px; color: rgb(56, 198, 234); word-break: break-all; background: rgb(7, 9, 12); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 10px 12px; margin: 8px 0px; }
+
+.key-new .warn { font-size: 12px; color: rgb(255, 180, 84); }
+
+.key-empty { color: rgb(95, 104, 116); font-size: 13px; padding: 6px 0px; }
+
+.doc-hero { padding: 64px 0px 20px; position: relative; overflow: hidden; }
+
+.code { background: rgb(7, 9, 12); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 18px 20px; overflow-x: auto; margin: 14px 0px; }
+
+.code pre { margin: 0px; font-family: "JetBrains Mono", monospace; font-size: 13px; line-height: 1.7; color: rgb(195, 201, 210); white-space: pre; }
+
+.code .c { color: rgb(95, 104, 116); }
+
+.code .k { color: rgb(56, 198, 234); }
+
+.code .s { color: rgb(126, 231, 135); }
+
+.step { display: flex; gap: 16px; margin: 0px 0px 8px; }
+
+.step .num { flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; background: rgba(56, 198, 234, 0.14); border: 1px solid rgba(56, 198, 234, 0.4); color: rgb(56, 198, 234); font-family: "JetBrains Mono", monospace; font-size: 13px; display: grid; place-items: center; }
+
+.step .body h3 { font-family: "JetBrains Mono", monospace; font-size: 15px; margin: 3px 0px 6px; }
+
+.step .body p { color: rgb(154, 163, 176); font-size: 14px; margin: 0px 0px 6px; line-height: 1.6; }
+
+.ep { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; font-size: 13.5px; margin-top: 8px; }
+
+.ep .m { font-family: "JetBrains Mono", monospace; color: rgb(56, 198, 234); }
+
+.ep .d { color: rgb(154, 163, 176); }
+
+.mark { background: none !important; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; padding: 0px !important; overflow: visible !important; }
+
+.mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+.mv-stage { position: relative; aspect-ratio: 1 / 1; overflow: hidden; display: grid; place-items: center; background: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0% 0% / 26px 26px, linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0% 0% / 26px 26px, radial-gradient(120% 100% at 50% 30%, rgb(20, 24, 30), rgb(10, 12, 16) 72%) 0% 0% / 100% 100%; }
+
+.mv-stage canvas { position: absolute; inset: 0px; display: block; z-index: 1; width: 100% !important; height: 100% !important; }
+
+.mv-stage .label { font-family: var(--mono); font-size: 12px; color: var(--muted-2); letter-spacing: 0.04em; text-align: center; padding: 0px 14px; z-index: 0; }
+
+.mv-stage .label .glyph { display: block; font-size: 30px; color: var(--acc); margin-bottom: 8px; opacity: 0.85; }
+
+.mv-loading { position: absolute; z-index: 2; font-family: var(--mono); font-size: 11px; color: var(--faint); letter-spacing: 0.05em; }
+
+.mv-card.mv-ready .mv-loading, .mv-card.mv-ready .mv-stage .label { display: none; }
+
+.mv-card.mv-fail canvas { display: none; }
+
+.mv-name { position: absolute; left: 10px; top: 10px; z-index: 3; font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.04em; background: rgba(8, 10, 14, 0.55); border: 1px solid rgba(255, 255, 255, 0.08); padding: 3px 8px; border-radius: 6px; backdrop-filter: blur(3px); }
+
+.mv-clips { position: absolute; right: 10px; bottom: 10px; z-index: 3; display: flex; gap: 5px; }
+
+.mv-clip { font-family: var(--mono); font-size: 11px; width: 26px; height: 26px; display: grid; place-items: center; cursor: pointer; color: var(--muted); background: rgba(8, 10, 14, 0.6); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 7px; transition: 0.15s; backdrop-filter: blur(3px); padding: 0px; }
+
+.mv-clip:hover { color: var(--text); border-color: rgba(56, 198, 234, 0.5); }
+
+.mv-clip.on { color: rgb(4, 18, 26); background: var(--acc); border-color: var(--acc); font-weight: 700; }
+
+.wip-card { opacity: 0.9; }
+
+.wip-stage { position: relative; aspect-ratio: 1 / 1; overflow: hidden; display: grid; place-items: center; background: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px) 0% 0% / 26px 26px, linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px) 0% 0% / 26px 26px, radial-gradient(120% 100% at 50% 30%, rgb(16, 19, 25), rgb(8, 9, 13) 72%) 0% 0% / 100% 100%; }
+
+.wip-stage .label { font-family: var(--mono); font-size: 12px; color: var(--muted-2); letter-spacing: 0.04em; text-align: center; padding: 0px 14px; }
+
+.wip-stage .label .glyph { display: block; font-size: 30px; color: var(--muted); margin-bottom: 8px; opacity: 0.7; }
+
+.wip-badge { position: absolute; left: 10px; top: 10px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(10, 12, 16); background: linear-gradient(90deg, rgb(245, 196, 81), rgb(240, 169, 58)); padding: 3px 9px; border-radius: 6px; font-weight: 700; }
+
+.btn[disabled] { opacity: 0.5; cursor: not-allowed; pointer-events: none; }
+
+.pack-card { border: 1px solid var(--line-2); border-radius: 16px; overflow: hidden; background: var(--panel); margin-bottom: 6px; }
+
+.mv-pack { position: relative; width: 100%; aspect-ratio: 1 / 1; }
+
+.mv-pack .mv-loading { position: absolute; inset: 0px; display: grid; place-items: center; font-family: var(--mono); font-size: 12px; color: var(--faint); letter-spacing: 0.05em; }
+
+.mv-pack.mv-ready .mv-loading { display: none; }
+
+.pack-info { display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap; padding: 22px 24px; border-top: 1px solid var(--line-2); }
+
+.pack-text { flex: 1 1 0%; min-width: 260px; }
+
+.pack-text h3 { font-family: var(--mono); font-size: 18px; margin: 0px 0px 8px; color: var(--text); font-weight: 600; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+
+.pack-count { font-size: 11px; color: var(--acc); letter-spacing: 0.04em; font-weight: 500; }
+
+.pack-text p { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 0px 0px 12px; max-width: 560px; }
+
+.pack-dl { white-space: nowrap; align-self: center; }
+
+.wip-tape { position: absolute; left: -8%; right: -8%; top: 50%; transform: translateY(-50%) rotate(-9deg); background: rgb(245, 196, 81); color: rgb(10, 12, 16); font-family: var(--mono); font-weight: 700; font-size: 13px; letter-spacing: 0.22em; text-align: center; padding: 9px 0px; border-top: 4px solid; border-bottom: 4px solid; border-image: repeating-linear-gradient(45deg, rgb(10, 12, 16) 0px, rgb(10, 12, 16) 10px, rgb(245, 196, 81) 10px, rgb(245, 196, 81) 20px) 4 / 1 / 0 stretch; box-shadow: rgb(0, 0, 0) 0px 14px 34px -14px; z-index: 3; }
+
+.prof-head { display: flex; align-items: center; gap: 18px; }
+
+.avatar { width: 64px; height: 64px; border-radius: 14px; flex: 0 0 auto; display: grid; place-items: center; font-family: var(--mono); font-weight: 700; font-size: 26px; color: rgb(4, 18, 26); background-image: ; background-repeat: ; background-attachment: ; background-origin: ; background-clip: ; background-color: ; background-size: cover; background-position: center center; border: 1px solid rgba(255, 255, 255, 0.14); }
+
+.avatar.img { color: transparent; }
+
+.prof-name { font-family: var(--mono); font-size: 19px; font-weight: 600; color: var(--text); }
+
+.prof-joined { font-family: var(--mono); font-size: 12.5px; color: var(--faint); margin-top: 4px; }
+
+.lock { font-size: 12px; opacity: 0.75; }
+
+.managed { display: block; font-size: 11.5px; color: var(--faint); margin-top: 3px; }
+
+.quota-wrap { margin: 16px 0px 4px; }
+
+.quota-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+
+.quota-num { font-family: var(--mono); font-size: 13px; color: var(--acc); }
+
+.quota-bar { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+
+.quota-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg,var(--acc),#7fe0f5); transition: width 0.5s; }
+
+.billing-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0px 6px; }
+
+.billing-actions .btn { width: auto; }
+
+.modal-back { position: fixed; inset: 0px; background: rgba(6, 8, 11, 0.72); backdrop-filter: blur(4px); display: none; place-items: center; z-index: 50; padding: 20px; }
+
+.modal-back.on { display: grid; }
+
+.modal { max-width: 440px; width: 100%; background: var(--panel); border: 1px solid rgba(255, 90, 90, 0.35); border-radius: 14px; padding: 26px; }
+
+.modal h3 { font-family: var(--mono); font-size: 18px; margin: 0px 0px 10px; color: rgb(229, 120, 127); }
+
+.modal p { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 0px 0px 20px; }
+
+.modal-btns { display: flex; justify-content: flex-end; gap: 12px; }
+
+.mv-solo { position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; background: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0% 0% / 26px 26px, linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px) 0% 0% / 26px 26px, radial-gradient(120% 100% at 50% 25%, rgb(20, 24, 30), rgb(10, 12, 16) 72%) 0% 0% / 100% 100%; }
+
+.mv-solo canvas { position: absolute; inset: 0px; display: block; z-index: 1; width: 100% !important; height: 100% !important; }
+
+.mv-solo .mv-loading { position: absolute; inset: 0px; display: grid; place-items: center; font-family: var(--mono); font-size: 11px; color: var(--faint); letter-spacing: 0.05em; z-index: 2; }
+
+.mv-solo.mv-ready .mv-loading { display: none; }
+
+.mv-next { position: absolute; right: 10px; top: 10px; z-index: 4; font-family: var(--mono); font-size: 11px; cursor: pointer; color: var(--muted); background: rgba(8, 10, 14, 0.6); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 7px; padding: 5px 10px; backdrop-filter: blur(3px); transition: 0.15s; }
+
+.mv-next:hover { color: rgb(4, 18, 26); background: var(--acc); border-color: var(--acc); font-weight: 700; }
+
+.mv-anim { position: absolute; right: 10px; bottom: 10px; z-index: 4; display: flex; gap: 5px; }
+
+.mv-anim .mv-clip { width: 30px; height: 30px; display: grid; place-items: center; cursor: pointer; padding: 0px; color: var(--muted); background: rgba(8, 10, 14, 0.62); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px; backdrop-filter: blur(3px); transition: 0.15s; }
+
+.mv-anim .mv-clip:hover { color: var(--text); border-color: rgba(56, 198, 234, 0.55); }
+
+.mv-anim .mv-clip.on { color: rgb(4, 18, 26); background: var(--acc); border-color: var(--acc); }
+
+.gift-row { display: flex; gap: 10px; align-items: center; }
+
+.gift-in { flex: 1 1 0%; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.mv-solo .mv-next { inset: auto auto 10px 50%; transform: translateX(-50%); }
+
+.mv-anim .mv-clip svg { width: 18px; height: 18px; }
+
+.nav-drop { position: relative; display: inline-flex; align-items: center; padding: 16px 0px; margin: -16px 0px; }
+
+.nav-drop-t { display: inline-flex; align-items: center; gap: 5px; }
+
+.nav-drop-t i { font-style: normal; font-size: 9px; line-height: 1; opacity: 0.65; transition: transform 0.15s; }
+
+.nav-drop:hover .nav-drop-t i { transform: rotate(180deg); }
+
+.nav-menu { position: absolute; top: 100%; left: -12px; z-index: 30; min-width: 150px; display: none; flex-direction: column; padding: 6px; background: var(--panel); border: 1px solid var(--line-3); border-radius: 10px; box-shadow: rgba(0, 0, 0, 0.45) 0px 12px 30px; }
+
+.nav-drop:hover .nav-menu, .nav-drop:focus-within .nav-menu { display: flex; }
+
+.nav-menu a { padding: 8px 12px; border-radius: 7px; text-decoration: none; color: inherit; white-space: nowrap; }
+
+.nav-menu a:hover { color: var(--acc); background: color-mix(in srgb,var(--acc) 12%,transparent); }
+
+.nav-menu a.on { color: var(--acc); }
+
+@media (max-width: 600px) {
+  .nav-drop { display: contents; }
+  .nav-drop-t { display: none; }
+  .nav-menu { display: contents; position: static; min-width: 0px; padding: 0px; border: 0px; background: none; box-shadow: none; }
+  .nav-menu a { padding: 0px; border-radius: 0px; }
+  .nav-links { justify-content: flex-start; }
+  .nav-links > :first-child { margin-left: auto; }
+}
+
+.art-back { font-family: var(--mono); font-size: 12.5px; color: var(--muted-2); text-decoration: none; display: inline-block; margin-bottom: 22px; letter-spacing: 0.04em; }
+
+.art-back:hover { color: var(--acc); }
+
+.doc code { font-family: var(--mono); font-size: 0.92em; color: var(--acc); background: color-mix(in srgb,var(--acc) 9%,transparent); border: 1px solid color-mix(in srgb,var(--acc) 22%,transparent); padding: 1px 6px; border-radius: 5px; }
+
+.art-res { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 26px 0px 34px; }
+
+.art-res-a { display: flex; align-items: center; gap: 12px; padding: 14px 16px; text-decoration: none; border: 1px solid var(--line-2); border-radius: 12px; background: var(--panel); transition: border-color 0.15s, transform 0.15s; }
+
+.art-res-a:hover { border-color: color-mix(in srgb,var(--acc) 45%,transparent); transform: translateY(-2px); }
+
+.art-res-a .ico { flex: 0 0 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; font-size: 13px; color: var(--acc); background: color-mix(in srgb,var(--acc) 12%,transparent); border: 1px solid color-mix(in srgb,var(--acc) 32%,transparent); }
+
+.art-res-a b { display: block; font-family: var(--mono); font-size: 13.5px; font-weight: 600; color: var(--text); }
+
+.art-res-a small { display: block; font-size: 12px; color: var(--faint); margin-top: 2px; }
+
+@media (max-width: 640px) {
+  .art-res { grid-template-columns: 1fr; }
+}
+
+.byline { display: flex; gap: 18px; align-items: flex-start; margin: 44px 0px 0px; padding: 24px 26px; border: 1px solid var(--line-2); border-radius: 14px; background: var(--panel-2); }
+
+.by-av { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; font-family: var(--mono); font-weight: 700; font-size: 22px; color: rgb(4, 18, 26); background: linear-gradient(135deg, rgb(56, 198, 234), rgb(127, 224, 245)); }
+
+.by-body { min-width: 0px; }
+
+.by-name { font-family: var(--mono); font-size: 16px; font-weight: 600; color: var(--text); line-height: 1.3; }
+
+.by-role { font-family: var(--mono); font-size: 11.5px; color: var(--acc); letter-spacing: 0.03em; margin-top: 3px; }
+
+.by-bio { font-size: 13.5px; line-height: 1.65; color: var(--muted); margin: 10px 0px 0px; max-width: 56ch; }
+
+.by-links { margin-top: 12px; display: flex; gap: 18px; flex-wrap: wrap; }
+
+.by-links a { font-family: var(--mono); font-size: 12.5px; color: var(--acc); text-decoration: none; }
+
+.by-links a:hover { text-decoration: underline; }
+
+@media (max-width: 560px) {
+  .byline { flex-direction: column; gap: 14px; padding: 20px; }
+  .by-av { flex-basis: 44px; width: 44px; height: 44px; font-size: 19px; border-radius: 12px; }
+}
+
+.nav-links > a.on { color: var(--acc); }
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400; font-stretch: normal; font-display: swap; src: url("https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzAKI_loc.ttf") format("truetype"); }
+
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 500; font-stretch: normal; font-display: swap; src: url("https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzAKI_loc.ttf") format("truetype"); }
+
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 600; font-stretch: normal; font-display: swap; src: url("https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zAKI_loc.ttf") format("truetype"); }
+
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 700; font-stretch: normal; font-display: swap; src: url("https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zAKI_loc.ttf") format("truetype"); }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjPVmSsac.ttf") format("truetype"); }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8-qxjPVmSsac.ttf") format("truetype"); }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8L6tjPVmSsac.ttf") format("truetype"); }
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-cb69a72e-d4f2-442c-b1f5-91f19d917a9c@mhtml.blink
+
+@charset "utf-8";
+
+@keyframes bhv-fade-in { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes bhv-slide-up { 
+  0% { transform: translateY(24px); opacity: 0; }
+  100% { transform: translateY(0px); opacity: 1; }
+}
+
+@keyframes bhv-slide-from-right { 
+  0% { transform: translateX(110%); opacity: 0; }
+  100% { transform: translateX(0px); opacity: 1; }
+}
+
+@keyframes bhv-slide-from-left { 
+  0% { transform: translateX(-110%); opacity: 0; }
+  100% { transform: translateX(0px); opacity: 1; }
+}
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-6d045697-87e2-43be-8a5f-6dfc18ae9890@mhtml.blink
+
+@charset "utf-8";
+
+.sp-fold { border: 1px solid var(--line-2); border-radius: 14px; background: var(--panel); padding: 18px 22px; }
+
+.sp-fold > summary { font-family: var(--mono); font-size: 14px; color: var(--acc); cursor: pointer; list-style: none; display: flex; align-items: center; gap: 9px; }
+
+.sp-fold > summary::-webkit-details-marker { display: none; }
+
+.sp-fold > summary::before { content: "+"; font-size: 16px; line-height: 1; opacity: 0.85; }
+
+.sp-fold[open] > summary::before { content: "âˆ’"; }
+
+.sp-fold > summary:hover { color: var(--text); }
+
+.sp-body { padding-top: 8px; }
+
+.sp-h3 { font-family: var(--mono); font-weight: 600; font-size: 18px; color: var(--text); margin: 26px 0px 8px; padding-top: 22px; border-top: 1px solid var(--line); }
+
+.sp-body > .sp-h3:first-child { margin-top: 12px; padding-top: 0px; border-top: 0px; }
+
+.sp-h4 { font-family: var(--mono); font-size: 14.5px; margin: 22px 0px 0px; color: var(--text); }
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-42f682e0-9279-4d0e-bbd9-4131e07284e7@mhtml.blink
+
+@charset "utf-8";
+
+.mv-next { font-size: 14px !important; padding: 10px 20px !important; border-radius: 9px !important; font-weight: 700 !important; color: rgb(4, 18, 26) !important; background: rgb(56, 198, 234) !important; border: 1px solid rgb(56, 198, 234) !important; box-shadow: rgba(56, 198, 234, 0.28) 0px 4px 14px !important; }
+
+.mv-next:hover { background: rgb(79, 211, 242) !important; border-color: rgb(79, 211, 242) !important; color: rgb(4, 18, 26) !important; }
+
+.mv-next:active { background: rgb(22, 107, 132) !important; border-color: rgb(22, 107, 132) !important; color: rgb(223, 243, 251) !important; box-shadow: none !important; }
+
+.mv-anim { flex-direction: column !important; align-items: flex-end !important; }
+
+.sub-box { border: 1px solid var(--line-3); border-radius: 14px; background: var(--panel); padding: 30px 32px; }
+
+.sub-h { font-family: var(--mono); font-weight: 600; font-size: 22px; letter-spacing: -0.01em; margin: 0px 0px 8px; color: var(--text); }
+
+.sub-p { font-size: 14.5px; line-height: 1.65; color: var(--muted); margin: 0px 0px 20px; max-width: 58ch; }
+
+.sub-form { min-height: 46px; }
+
+.sub-note { font-family: var(--mono); font-size: 11.5px; line-height: 1.6; color: var(--faint); margin: 14px 0px 0px; }
+
+@media (max-width: 560px) {
+  .sub-box { padding: 24px 20px; }
+}
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/html
+Content-ID: <frame-5EAFE21290C46673C67DA6E9B954CA18@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://subscribe-forms.beehiiv.com/v3/forms/65a38a79-b1b3-43ee-9f40-a544e821e197?layout=slim&referrer=https%253A%252F%252Fgobkit.com%252Ffreebies
+
+<!DOCTYPE html><html class="wf-ptserif-n7-active wf-ptserif-n4-active wf-ptserif-i7-active wf-jetbrainsmono-n7-active wf-ptserif-i4-active wf-jetbrainsmono-n4-active wf-jetbrainsmono-i4-active wf-jetbrainsmono-i7-active wf-active"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-215ede15-3862-416e-aab0-a293dea8ba5c@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-9b69d309-cafd-4a88-bde6-5b8a6ec73d36@mhtml.blink" />
+    <title>Subscribe Form</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="W8YX6K0lrXVdTHBs1KIWH1D4beDBr1YhsaXJAuBLg3VE6jqBlXHb-_wCcnHD7rDvSFw0Cpci0x5P08kdWkeuZQ">
+    
+    <link rel="stylesheet" href="https://subscribe-forms.beehiiv.com/assets/application-bd6c2568.css">
+
+    <!-- Google Tag Manager -->
+      
+
+    <!-- End Google Tag Manager -->
+    
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/application-921ebbda.js">
+<link rel="modulepreload" href="https://ga.jspm.io/npm:rails-ujs@5.2.8-1/lib/assets/compiled/rails-ujs.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/stimulus.min-4b1e420e.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/stimulus-loading-1fc53fe7.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/flatpickr-bc43d5e1.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/stimulus-flatpickr-e6ced17f.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/idiomorph-ed0e433a.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/webfontloader-0ac16cf4.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/application-3affb389.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/date_controller-f89b0441.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/font_loader_controller-f37a8614.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/human_cookie_controller-82d3e2a4.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/index-ba7333b9.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/messages_controller-ed59d7c6.js">
+<link rel="modulepreload" href="https://subscribe-forms.beehiiv.com/assets/controllers/placeholder_controller-61a7152a.js">
+
+
+    <!-- Load HUMAN script to allow for bot protection on watched routes -->
+        
+
+  
+
+  
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700italic%7CJetBrains+Mono:400,700,400italic,700italic" media="all">
+
+  </head>
+
+  <body style="margin: 0px;" data-controller="messages" data-action="message@window-&gt;messages#newMessage">
+    
+
+    <div id="beehiiv-subscribe-form" class="bhv-layout-slim" style="align-items: start; background-color: #00000000; background-position: center; background-repeat: no-repeat; background-size: cover; border-color: #000000; border-radius: 0px 0px 0px 0px; border-style: solid; border-width: 0px; display: flex; flex-direction: column; gap: 0px; height: max-content; justify-content: center; position: relative; width: 100%; max-width: 100%" data-width="100%" data-height="max-content" data-box-shadow="0 0 #0000" data-border-radius="0px 0px 0px 0px" data-action="beehiiv:refreshed@document-&gt;font-loader#loadFonts" data-controller="font-loader" data-font-loader-families-value="[&quot;PT Serif:400,700,400italic,700italic&quot;,&quot;JetBrains Mono:400,700,400italic,700italic&quot;]">
+  
+
+  <template id="toast-template">
+    <div id="beehiiv-toast" style="position: fixed; top: 12px; background: white; color: black; padding: 8px 12px; line-height: 20px; max-width: 400px; align-items: center; display: flex; font-size: 14px; flex-direction: row; gap: 12px; border-radius: 6px; box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.10), 0px 2px 4px -1px rgba(0, 0, 0, 0.06); font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'; z-index: 100000; left: 50%; transform: translateX(-50%);">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M10 20C15.5228 20 20 15.5228 20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 15.5228 4.47715 20 10 20Z" fill="#059669"></path>
+        <path d="M5.91421 8.65659L4.5 10.0708L8.74264 14.3134L10.1569 12.8992L5.91421 8.65659Z" fill="white"></path>
+        <path d="M15.9852 7.41421L14.571 6L7.49995 13.0711L8.91416 14.4853L15.9852 7.41421Z" fill="white"></path>
+      </svg>
+
+      <div>
+          Success! Now check your email to confirm your subscription.
+      </div>
+    </div>
+  </template>
+
+    <form data-controller="human-cookie" id="subscribe-form" style="align-items: start; background-color: unset; display: flex; flex-direction: column; gap: 16px; justify-content: center; width: 100%; max-width: 100%" action="https://subscribe-forms.beehiiv.com/api/submit" accept-charset="UTF-8" data-remote="true" method="post">
+    <div style="background-color: #00000000; background-position: center; background-repeat: no-repeat; background-size: cover; border-color: #000000; border-radius: 8px 8px 8px 8px; border-style: solid; border-width: 0px; display: flex; flex-direction: row; gap: 8px; overflow: hidden; padding: 0px 0px 0px 0px; width: calc(100% + 0px + 0px); max-width: 100%;flex-direction:row;">
+      
+      
+      
+      
+      
+
+      <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 8px;">
+
+  <div class="input-wrapper">
+    <input placeholder="you@studio.com" style="background-color: #07090C; background-position: center; background-repeat: no-repeat; background-size: cover; border-color: #262A31; border-radius: 8px 8px 8px 8px; border-style: solid; border-width: 1px; color: #DFE3E8; display: block; font-family: JetBrains Mono; font-size: 14px; font-weight: 400; height: calc(24px + 46px + (2 * 1px)); padding: 12px 16px; width: 100%" required="required" type="email" name="form[email]" id="form_email">
+  </div>
+
+  
+</div>
+
+      <button name="button" type="submit" id="submit-button" data-disable-with="Workingâ€¦" style="align-items: center; background-color: #38C6EA; background-position: center; background-repeat: no-repeat; background-size: cover; border-color: #000000; border-radius: 8px 8px 8px 8px; border-style: solid; border-width: 0px; color: #08090B; display: flex; font-family: JetBrains Mono; font-size: 14px; font-weight: 700; height: calc(24px + 46px + (2 * 1px)); justify-content: center; padding: 12px 16px; width: auto">Get free assets</button>
+    </div>
+    <div id="form-error-message" style="display:none;color:red;width:100%;text-align:center;font-size:12px;"></div>
+</form>
+</div>
+  
+
+<iframe name="q7k2m8010129" aria-hidden="true" tabindex="-1" style="display: none;"></iframe><iframe src="cid:frame-6295EF10B5C40347833C71E2E5CA6051@mhtml.blink" data-frame-token="d-csyk8ep4k-1789832639460" referrerpolicy="strict-origin-when-cross-origin" aria-hidden="true" tabindex="-1" role="presentation" title="" style="position: absolute; visibility: hidden; pointer-events: none; border: 0px; top: 0px; left: 0px; width: 1px; height: 1px; overflow: hidden; opacity: 0;"></iframe><div><span style="position: absolute; left: -9999px; font-size: 72px; font-style: normal; font-weight: normal; letter-spacing: normal; line-break: auto; line-height: normal; text-transform: none; text-align: left; text-decoration: none; text-shadow: none; white-space: normal; word-break: normal; word-spacing: normal; font-family: test-font;">mmmmmmmmmmlli</span><span style="position: absolute; left: -9999px; font-size: 72px; font-style: normal; font-weight: normal; letter-spacing: normal; line-break: auto; line-height: normal; text-transform: none; text-align: left; text-decoration: none; text-shadow: none; white-space: normal; word-break: normal; word-spacing: normal; font-family: &quot;Wingdings 2&quot;;">mmmmmmmmmmlli</span></div></body></html>
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700italic%7CJetBrains+Mono:400,700,400italic,700italic
+
+@charset "utf-8";
+
+@font-face { font-family: "JetBrains Mono"; font-style: italic; font-weight: 400; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDba2o-flEEny0FZhsfKu5WU4xD-IQ-PuZJJXxfpAO-LfmOXmaexhAPB.ttf") format("truetype"); }
+
+@font-face { font-family: "JetBrains Mono"; font-style: italic; font-weight: 700; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDba2o-flEEny0FZhsfKu5WU4xD-IQ-PuZJJXxfpAO9seWOXmaexhAPB.ttf") format("truetype"); }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxTOlOQk6WThg.ttf") format("truetype"); }
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 700; src: url("https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8L6tTOlOQk6WThg.ttf") format("truetype"); }
+
+@font-face { font-family: "PT Serif"; font-style: italic; font-weight: 400; src: url("https://fonts.gstatic.com/s/ptserif/v19/EJRTQgYoZZY2vCFuvAFT_r21dwT9rcs.ttf") format("truetype"); }
+
+@font-face { font-family: "PT Serif"; font-style: italic; font-weight: 700; src: url("https://fonts.gstatic.com/s/ptserif/v19/EJRQQgYoZZY2vCFuvAFT9gaQZynfpeFC-I0.ttf") format("truetype"); }
+
+@font-face { font-family: "PT Serif"; font-style: normal; font-weight: 400; src: url("https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvAFWzrq_dSb_.ttf") format("truetype"); }
+
+@font-face { font-family: "PT Serif"; font-style: normal; font-weight: 700; src: url("https://fonts.gstatic.com/s/ptserif/v19/EJRSQgYoZZY2vCFuvAnt66qSVy7Vp8NA.ttf") format("truetype"); }
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://subscribe-forms.beehiiv.com/assets/application-bd6c2568.css
+
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+input[type="date"]::-webkit-calendar-picker-indicator { background: transparent; inset: 0px; color: transparent; cursor: pointer; height: auto; position: absolute; width: auto; }
+
+.flatpickr-calendar { opacity: 0; display: none; text-align: center; visibility: hidden; padding: 0px; animation: auto ease 0s 1 normal none running none; direction: ltr; border: 0px; font-size: 14px; line-height: 24px; border-radius: 5px; position: absolute; width: 307.875px; box-sizing: border-box; touch-action: manipulation; background: rgb(255, 255, 255); box-shadow: rgb(238, 238, 238) 1px 0px 0px, rgb(238, 238, 238) -1px 0px 0px, rgb(238, 238, 238) 0px 1px 0px, rgb(238, 238, 238) 0px -1px 0px, rgba(0, 0, 0, 0.08) 0px 3px 13px; }
+
+.flatpickr-calendar.open, .flatpickr-calendar.inline { opacity: 1; max-height: 640px; visibility: visible; }
+
+.flatpickr-calendar.open { display: inline-block; z-index: 99999; }
+
+.flatpickr-calendar.animate.open { animation: 300ms cubic-bezier(0.23, 1, 0.32, 1) 0s 1 normal none running fpFadeInDown; }
+
+.flatpickr-calendar.inline { display: block; position: relative; top: 2px; }
+
+.flatpickr-calendar.static { position: absolute; top: calc(100% + 2px); }
+
+.flatpickr-calendar.static.open { z-index: 999; display: block; }
+
+.flatpickr-calendar.multiMonth .flatpickr-days .dayContainer:nth-child(n+1) .flatpickr-day.inRange:nth-child(7n+7) { box-shadow: none !important; }
+
+.flatpickr-calendar.multiMonth .flatpickr-days .dayContainer:nth-child(n+2) .flatpickr-day.inRange:nth-child(7n+1) { box-shadow: rgb(230, 230, 230) -2px 0px 0px, rgb(230, 230, 230) 5px 0px 0px; }
+
+.flatpickr-calendar .hasWeeks .dayContainer, .flatpickr-calendar .hasTime .dayContainer { border-bottom: 0px; border-bottom-right-radius: 0px; border-bottom-left-radius: 0px; }
+
+.flatpickr-calendar .hasWeeks .dayContainer { border-left: 0px; }
+
+.flatpickr-calendar.hasTime .flatpickr-time { height: 40px; border-top: 1px solid rgb(238, 238, 238); }
+
+.flatpickr-calendar.noCalendar.hasTime .flatpickr-time { height: auto; }
+
+.flatpickr-calendar::before, .flatpickr-calendar::after { position: absolute; display: block; pointer-events: none; border: solid transparent; content: ""; height: 0px; width: 0px; left: 22px; }
+
+.flatpickr-calendar.rightMost::before, .flatpickr-calendar.arrowRight::before, .flatpickr-calendar.rightMost::after, .flatpickr-calendar.arrowRight::after { left: auto; right: 22px; }
+
+.flatpickr-calendar.arrowCenter::before, .flatpickr-calendar.arrowCenter::after { left: 50%; right: 50%; }
+
+.flatpickr-calendar::before { border-width: 5px; margin: 0px -5px; }
+
+.flatpickr-calendar::after { border-width: 4px; margin: 0px -4px; }
+
+.flatpickr-calendar.arrowTop::before, .flatpickr-calendar.arrowTop::after { bottom: 100%; }
+
+.flatpickr-calendar.arrowTop::before { border-bottom-color: rgb(238, 238, 238); }
+
+.flatpickr-calendar.arrowTop::after { border-bottom-color: rgb(255, 255, 255); }
+
+.flatpickr-calendar.arrowBottom::before, .flatpickr-calendar.arrowBottom::after { top: 100%; }
+
+.flatpickr-calendar.arrowBottom::before { border-top-color: rgb(238, 238, 238); }
+
+.flatpickr-calendar.arrowBottom::after { border-top-color: rgb(255, 255, 255); }
+
+.flatpickr-calendar:focus { outline: 0px; }
+
+.flatpickr-wrapper { position: relative; display: inline-block; }
+
+.flatpickr-months { display: flex; }
+
+.flatpickr-months .flatpickr-month { background: transparent; color: rgb(60, 63, 64); fill: rgb(60, 63, 64); height: 34px; line-height: 1; text-align: center; position: relative; user-select: none; overflow: hidden; -webkit-box-flex: 1; flex: 1 1 0%; }
+
+.flatpickr-months .flatpickr-prev-month, .flatpickr-months .flatpickr-next-month { user-select: none; text-decoration: none; cursor: pointer; position: absolute; top: 0px; height: 34px; padding: 10px; z-index: 3; color: rgb(60, 63, 64); fill: rgb(60, 63, 64); }
+
+.flatpickr-months .flatpickr-prev-month.flatpickr-disabled, .flatpickr-months .flatpickr-next-month.flatpickr-disabled { display: none; }
+
+.flatpickr-months .flatpickr-prev-month i, .flatpickr-months .flatpickr-next-month i { position: relative; }
+
+.flatpickr-months .flatpickr-prev-month.flatpickr-prev-month, .flatpickr-months .flatpickr-next-month.flatpickr-prev-month { left: 0px; }
+
+.flatpickr-months .flatpickr-prev-month.flatpickr-next-month, .flatpickr-months .flatpickr-next-month.flatpickr-next-month { right: 0px; }
+
+.flatpickr-months .flatpickr-prev-month:hover, .flatpickr-months .flatpickr-next-month:hover { color: rgb(246, 71, 71); }
+
+.flatpickr-months .flatpickr-prev-month:hover svg, .flatpickr-months .flatpickr-next-month:hover svg { fill: rgb(246, 71, 71); }
+
+.flatpickr-months .flatpickr-prev-month svg, .flatpickr-months .flatpickr-next-month svg { width: 14px; height: 14px; }
+
+.flatpickr-months .flatpickr-prev-month svg path, .flatpickr-months .flatpickr-next-month svg path { transition: fill 0.1s; fill: inherit; }
+
+.numInputWrapper { position: relative; height: auto; }
+
+.numInputWrapper input, .numInputWrapper span { display: inline-block; }
+
+.numInputWrapper input { width: 100%; }
+
+.numInputWrapper input::-ms-clear { display: none; }
+
+.numInputWrapper input::-webkit-outer-spin-button, .numInputWrapper input::-webkit-inner-spin-button { margin: 0px; appearance: none; }
+
+.numInputWrapper span { position: absolute; right: 0px; width: 14px; padding: 0px 4px 0px 2px; height: 50%; line-height: 50%; opacity: 0; cursor: pointer; border: 1px solid rgba(64, 72, 72, 0.15); box-sizing: border-box; }
+
+.numInputWrapper span:hover { background: rgba(0, 0, 0, 0.1); }
+
+.numInputWrapper span:active { background: rgba(0, 0, 0, 0.2); }
+
+.numInputWrapper span::after { display: block; content: ""; position: absolute; }
+
+.numInputWrapper span.arrowUp { top: 0px; border-bottom: 0px; }
+
+.numInputWrapper span.arrowUp::after { border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 4px solid rgba(64, 72, 72, 0.6); top: 26%; }
+
+.numInputWrapper span.arrowDown { top: 50%; }
+
+.numInputWrapper span.arrowDown::after { border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 4px solid rgba(64, 72, 72, 0.6); top: 40%; }
+
+.numInputWrapper span svg { width: inherit; height: auto; }
+
+.numInputWrapper span svg path { fill: rgba(60, 63, 64, 0.5); }
+
+.numInputWrapper:hover { background: rgba(0, 0, 0, 0.05); }
+
+.numInputWrapper:hover span { opacity: 1; }
+
+.flatpickr-current-month { font-size: 135%; font-weight: 300; color: inherit; position: absolute; width: 75%; left: 12.5%; padding: 7.48px 0px 0px; line-height: 1; height: 34px; display: inline-block; text-align: center; transform: translate3d(0px, 0px, 0px); }
+
+.flatpickr-current-month span.cur-month { font-family: inherit; font-weight: 700; color: inherit; display: inline-block; margin-left: 0.5ch; padding: 0px; }
+
+.flatpickr-current-month span.cur-month:hover { background: rgba(0, 0, 0, 0.05); }
+
+.flatpickr-current-month .numInputWrapper { width: 6ch; display: inline-block; }
+
+.flatpickr-current-month .numInputWrapper span.arrowUp::after { border-bottom-color: rgb(60, 63, 64); }
+
+.flatpickr-current-month .numInputWrapper span.arrowDown::after { border-top-color: rgb(60, 63, 64); }
+
+.flatpickr-current-month input.cur-year { background: transparent; box-sizing: border-box; color: inherit; cursor: text; padding: 0px 0px 0px 0.5ch; margin: 0px; display: inline-block; font-size: inherit; font-family: inherit; font-weight: 300; line-height: inherit; height: auto; border: 0px; border-radius: 0px; vertical-align: initial; appearance: textfield; }
+
+.flatpickr-current-month input.cur-year:focus { outline: 0px; }
+
+.flatpickr-current-month input.cur-year[disabled], .flatpickr-current-month input.cur-year[disabled]:hover { font-size: 100%; color: rgba(60, 63, 64, 0.5); background: transparent; pointer-events: none; }
+
+.flatpickr-current-month .flatpickr-monthDropdown-months { background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 0px; color: inherit; cursor: pointer; font-size: inherit; font-family: inherit; font-weight: 300; height: auto; line-height: inherit; margin: -1px 0px 0px; outline: none; padding: 0px 0px 0px 0.5ch; position: relative; vertical-align: initial; box-sizing: border-box; appearance: menulist; width: auto; }
+
+.flatpickr-current-month .flatpickr-monthDropdown-months:focus, .flatpickr-current-month .flatpickr-monthDropdown-months:active { outline: none; }
+
+.flatpickr-current-month .flatpickr-monthDropdown-months:hover { background: rgba(0, 0, 0, 0.05); }
+
+.flatpickr-current-month .flatpickr-monthDropdown-months .flatpickr-monthDropdown-month { background-color: transparent; outline: none; padding: 0px; }
+
+.flatpickr-weekdays { background: transparent; text-align: center; overflow: hidden; width: 100%; display: flex; -webkit-box-align: center; align-items: center; height: 28px; }
+
+.flatpickr-weekdays .flatpickr-weekdaycontainer { display: flex; -webkit-box-flex: 1; flex: 1 1 0%; }
+
+span.flatpickr-weekday { cursor: default; font-size: 90%; background: transparent; color: rgba(0, 0, 0, 0.54); line-height: 1; margin: 0px; text-align: center; display: block; -webkit-box-flex: 1; flex: 1 1 0%; font-weight: bolder; }
+
+.dayContainer, .flatpickr-weeks { padding: 1px 0px 0px; }
+
+.flatpickr-days { position: relative; overflow: hidden; display: flex; -webkit-box-align: start; align-items: flex-start; width: 307.875px; }
+
+.flatpickr-days:focus { outline: 0px; }
+
+.dayContainer { padding: 0px; outline: 0px; text-align: left; width: 307.875px; min-width: 307.875px; max-width: 307.875px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-around; transform: translate3d(0px, 0px, 0px); opacity: 1; }
+
+.dayContainer + .dayContainer { box-shadow: rgb(238, 238, 238) -1px 0px 0px; }
+
+.flatpickr-day { background: none; border: 1px solid transparent; border-radius: 150px; box-sizing: border-box; color: rgb(64, 72, 72); cursor: pointer; font-weight: 400; width: 14.2857%; flex-basis: 14.2857%; max-width: 39px; height: 39px; line-height: 39px; margin: 0px; display: inline-block; position: relative; -webkit-box-pack: center; justify-content: center; text-align: center; }
+
+.flatpickr-day.inRange, .flatpickr-day.prevMonthDay.inRange, .flatpickr-day.nextMonthDay.inRange, .flatpickr-day.today.inRange, .flatpickr-day.prevMonthDay.today.inRange, .flatpickr-day.nextMonthDay.today.inRange, .flatpickr-day:hover, .flatpickr-day.prevMonthDay:hover, .flatpickr-day.nextMonthDay:hover, .flatpickr-day:focus, .flatpickr-day.prevMonthDay:focus, .flatpickr-day.nextMonthDay:focus { cursor: pointer; outline: 0px; background: rgb(233, 233, 233); border-color: rgb(233, 233, 233); }
+
+.flatpickr-day.today { border-color: rgb(246, 71, 71); }
+
+.flatpickr-day.today:hover, .flatpickr-day.today:focus { border-color: rgb(246, 71, 71); background: rgb(246, 71, 71); color: rgb(255, 255, 255); }
+
+.flatpickr-day.selected, .flatpickr-day.startRange, .flatpickr-day.endRange, .flatpickr-day.selected.inRange, .flatpickr-day.startRange.inRange, .flatpickr-day.endRange.inRange, .flatpickr-day.selected:focus, .flatpickr-day.startRange:focus, .flatpickr-day.endRange:focus, .flatpickr-day.selected:hover, .flatpickr-day.startRange:hover, .flatpickr-day.endRange:hover, .flatpickr-day.selected.prevMonthDay, .flatpickr-day.startRange.prevMonthDay, .flatpickr-day.endRange.prevMonthDay, .flatpickr-day.selected.nextMonthDay, .flatpickr-day.startRange.nextMonthDay, .flatpickr-day.endRange.nextMonthDay { background: rgb(79, 153, 255); box-shadow: none; color: rgb(255, 255, 255); border-color: rgb(79, 153, 255); }
+
+.flatpickr-day.selected.startRange, .flatpickr-day.startRange.startRange, .flatpickr-day.endRange.startRange { border-radius: 50px 0px 0px 50px; }
+
+.flatpickr-day.selected.endRange, .flatpickr-day.startRange.endRange, .flatpickr-day.endRange.endRange { border-radius: 0px 50px 50px 0px; }
+
+.flatpickr-day.selected.startRange + .endRange:not(:nth-child(7n+1)), .flatpickr-day.startRange.startRange + .endRange:not(:nth-child(7n+1)), .flatpickr-day.endRange.startRange + .endRange:not(:nth-child(7n+1)) { box-shadow: rgb(79, 153, 255) -10px 0px 0px; }
+
+.flatpickr-day.selected.startRange.endRange, .flatpickr-day.startRange.startRange.endRange, .flatpickr-day.endRange.startRange.endRange { border-radius: 50px; }
+
+.flatpickr-day.inRange { border-radius: 0px; box-shadow: rgb(233, 233, 233) -5px 0px 0px, rgb(233, 233, 233) 5px 0px 0px; }
+
+.flatpickr-day.flatpickr-disabled, .flatpickr-day.flatpickr-disabled:hover, .flatpickr-day.prevMonthDay, .flatpickr-day.nextMonthDay, .flatpickr-day.notAllowed, .flatpickr-day.notAllowed.prevMonthDay, .flatpickr-day.notAllowed.nextMonthDay { color: rgba(64, 72, 72, 0.3); background: transparent; border-color: rgb(233, 233, 233); cursor: default; }
+
+.flatpickr-day.flatpickr-disabled, .flatpickr-day.flatpickr-disabled:hover { cursor: not-allowed; color: rgba(64, 72, 72, 0.1); }
+
+.flatpickr-day.week.selected { border-radius: 0px; box-shadow: rgb(79, 153, 255) -5px 0px 0px, rgb(79, 153, 255) 5px 0px 0px; }
+
+.flatpickr-day.hidden { visibility: hidden; }
+
+.rangeMode .flatpickr-day { margin-top: 1px; }
+
+.flatpickr-weekwrapper { float: left; }
+
+.flatpickr-weekwrapper .flatpickr-weeks { padding: 0px 12px; box-shadow: rgb(238, 238, 238) 1px 0px 0px; }
+
+.flatpickr-weekwrapper .flatpickr-weekday { float: none; width: 100%; line-height: 28px; }
+
+.flatpickr-weekwrapper span.flatpickr-day, .flatpickr-weekwrapper span.flatpickr-day:hover { display: block; width: 100%; max-width: none; color: rgba(64, 72, 72, 0.3); background: transparent; cursor: default; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+
+.flatpickr-innerContainer { display: flex; box-sizing: border-box; overflow: hidden; }
+
+.flatpickr-rContainer { display: inline-block; padding: 0px; box-sizing: border-box; }
+
+.flatpickr-time { text-align: center; outline: 0px; height: 0px; line-height: 40px; max-height: 40px; box-sizing: border-box; overflow: hidden; display: flex; }
+
+.flatpickr-time::after { content: ""; display: table; clear: both; }
+
+.flatpickr-time .numInputWrapper { -webkit-box-flex: 1; flex: 1 1 0%; width: 40%; height: 40px; float: left; }
+
+.flatpickr-time .numInputWrapper span.arrowUp::after { border-bottom-color: rgb(64, 72, 72); }
+
+.flatpickr-time .numInputWrapper span.arrowDown::after { border-top-color: rgb(64, 72, 72); }
+
+.flatpickr-time.hasSeconds .numInputWrapper { width: 26%; }
+
+.flatpickr-time.time24hr .numInputWrapper { width: 49%; }
+
+.flatpickr-time input { background: transparent; box-shadow: none; border: 0px; border-radius: 0px; text-align: center; margin: 0px; padding: 0px; height: inherit; line-height: inherit; color: rgb(64, 72, 72); font-size: 14px; position: relative; box-sizing: border-box; appearance: textfield; }
+
+.flatpickr-time input.flatpickr-hour { font-weight: bold; }
+
+.flatpickr-time input.flatpickr-minute, .flatpickr-time input.flatpickr-second { font-weight: 400; }
+
+.flatpickr-time input:focus { outline: 0px; border: 0px; }
+
+.flatpickr-time .flatpickr-time-separator, .flatpickr-time .flatpickr-am-pm { height: inherit; float: left; line-height: inherit; color: rgb(64, 72, 72); font-weight: bold; width: 2%; user-select: none; align-self: center; }
+
+.flatpickr-time .flatpickr-am-pm { outline: 0px; width: 18%; cursor: pointer; text-align: center; font-weight: 400; }
+
+.flatpickr-time input:hover, .flatpickr-time .flatpickr-am-pm:hover, .flatpickr-time input:focus, .flatpickr-time .flatpickr-am-pm:focus { background: rgb(241, 241, 241); }
+
+.flatpickr-input[readonly] { cursor: pointer; }
+
+@-webkit-keyframes fpFadeInDown { 
+  0% { opacity: 0; transform: translate3d(0px, -20px, 0px); }
+  100% { opacity: 1; transform: translate3d(0px, 0px, 0px); }
+}
+
+@keyframes fpFadeInDown { 
+  0% { opacity: 0; transform: translate3d(0px, -20px, 0px); }
+  100% { opacity: 1; transform: translate3d(0px, 0px, 0px); }
+}
+
+.flatpickr-calendar { width: 307.875px; }
+
+.dayContainer { padding: 0px; border-right: 0px; }
+
+span.flatpickr-day, span.flatpickr-day.prevMonthDay, span.flatpickr-day.nextMonthDay { border-width: 1px; border-style: solid; border-color: rgb(233, 233, 233) transparent rgb(233, 233, 233) rgb(233, 233, 233); border-image: none; max-width: none; border-radius: 0px !important; }
+
+span.flatpickr-day:nth-child(n+8), span.flatpickr-day.prevMonthDay:nth-child(n+8), span.flatpickr-day.nextMonthDay:nth-child(n+8) { border-top-color: transparent; }
+
+span.flatpickr-day:nth-child(7n-6), span.flatpickr-day.prevMonthDay:nth-child(7n-6), span.flatpickr-day.nextMonthDay:nth-child(7n-6) { border-left: 0px; }
+
+span.flatpickr-day:nth-child(n+36), span.flatpickr-day.prevMonthDay:nth-child(n+36), span.flatpickr-day.nextMonthDay:nth-child(n+36) { border-bottom: 0px; }
+
+span.flatpickr-day:nth-child(-n+7), span.flatpickr-day.prevMonthDay:nth-child(-n+7), span.flatpickr-day.nextMonthDay:nth-child(-n+7) { margin-top: 0px; }
+
+span.flatpickr-day.today:not(.selected), span.flatpickr-day.prevMonthDay.today:not(.selected), span.flatpickr-day.nextMonthDay.today:not(.selected) { border-color: transparent transparent rgb(246, 71, 71) rgb(233, 233, 233); }
+
+span.flatpickr-day.today:not(.selected):hover, span.flatpickr-day.prevMonthDay.today:not(.selected):hover, span.flatpickr-day.nextMonthDay.today:not(.selected):hover { border: 1px solid rgb(246, 71, 71); }
+
+span.flatpickr-day.startRange, span.flatpickr-day.prevMonthDay.startRange, span.flatpickr-day.nextMonthDay.startRange, span.flatpickr-day.endRange, span.flatpickr-day.prevMonthDay.endRange, span.flatpickr-day.nextMonthDay.endRange { border-color: rgb(79, 153, 255); }
+
+span.flatpickr-day.today, span.flatpickr-day.prevMonthDay.today, span.flatpickr-day.nextMonthDay.today, span.flatpickr-day.selected, span.flatpickr-day.prevMonthDay.selected, span.flatpickr-day.nextMonthDay.selected { z-index: 2; }
+
+.rangeMode .flatpickr-day { margin-top: -1px; }
+
+.flatpickr-weekwrapper .flatpickr-weeks { box-shadow: none; }
+
+.flatpickr-weekwrapper span.flatpickr-day { border: 0px; margin: -1px 0px 0px -1px; }
+
+.hasWeeks .flatpickr-days { border-right: 0px; }
+
+@media screen and (min-width:0\0) and (min-resolution: 72dpi) {
+  span.flatpickr-day { display: block; -webkit-box-flex: 1; flex: 1 0 auto; }
+}
+
+@media (max-width: 640px) {
+  #beehiiv-subscribe-form { flex-wrap: wrap; }
+}
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-9b69d309-cafd-4a88-bde6-5b8a6ec73d36@mhtml.blink
+
+@charset "utf-8";
+
+@scope {
+  input::placeholder { color: rgb(95, 104, 116); }
+}
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-215ede15-3862-416e-aab0-a293dea8ba5c@mhtml.blink
+
+@charset "utf-8";
+
+body { background-color: transparent !important; }
+
+#beehiiv-subscribe-form { background-color: transparent !important; background-image: none !important; }
+
+@media (max-width: 480px) {
+  #subscribe-form { flex-direction: column !important; }
+  .bhv-sticky #subscribe-form, .bhv-sticky #subscribe-form > div:first-child { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
+  #beehiiv-subscribe-form.bhv-sticky.bhv-layout-regular { padding: 16px 0px !important; }
+}
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/html
+Content-ID: <frame-E6515AF138DD0B44988E13D86DE4D40D@mhtml.blink>
+Content-Transfer-Encoding: binary
+
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body></body></html>
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN----
+Content-Type: text/html
+Content-ID: <frame-6295EF10B5C40347833C71E2E5CA6051@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://js.px-cloud.net/?t=d-csyk8ep4k-1789832639460&v=d801ad7a-b440-11f1-800e-60ad15421ca4&h=c3Vic2NyaWJlLWZvcm1zLmJlZWhpaXYuY29t&a=PXeBumDLwe
+
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252"><link rel="shortcut icon" href="data:,"></head><body></body></html>
+------MultipartBoundary--R3IWcHL2dqN9XrOSklaojA8TOD4tFF1tLhChSc3jHN------
